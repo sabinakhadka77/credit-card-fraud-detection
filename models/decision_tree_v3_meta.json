@@ -1,0 +1,209 @@
+{
+  "model_name": "decision_tree",
+  "display_name": "Decision Tree",
+  "schema": "bank_transactions",
+  "serves_live_predictions": true,
+  "feature_names": [
+    "num__log_amount",
+    "num__hour_of_day",
+    "num__day_of_week",
+    "num__is_weekend",
+    "num__is_night",
+    "cat__merchant_category_Clothing & Apparel",
+    "cat__merchant_category_Education",
+    "cat__merchant_category_Electronics",
+    "cat__merchant_category_Entertainment",
+    "cat__merchant_category_Fuel",
+    "cat__merchant_category_Grocery",
+    "cat__merchant_category_Healthcare",
+    "cat__merchant_category_Home Goods",
+    "cat__merchant_category_Jewelry",
+    "cat__merchant_category_Online Retail",
+    "cat__merchant_category_Pharmacy",
+    "cat__merchant_category_Restaurant",
+    "cat__merchant_category_Travel",
+    "cat__merchant_category_Utilities",
+    "cat__location_Bhaktapur",
+    "cat__location_Bharatpur",
+    "cat__location_Biratnagar",
+    "cat__location_Birgunj",
+    "cat__location_Butwal",
+    "cat__location_Dhangadhi",
+    "cat__location_Dharan",
+    "cat__location_Hetauda",
+    "cat__location_Itahari",
+    "cat__location_Janakpur",
+    "cat__location_Kathmandu",
+    "cat__location_Lalitpur",
+    "cat__location_Nepalgunj",
+    "cat__location_Pokhara",
+    "cat__device_ATM",
+    "cat__device_Card Terminal",
+    "cat__device_Mobile App",
+    "cat__device_POS Terminal",
+    "cat__device_Web Browser",
+    "cat__transaction_type_ATM Withdrawal",
+    "cat__transaction_type_International",
+    "cat__transaction_type_Mobile Payment",
+    "cat__transaction_type_Online",
+    "cat__transaction_type_POS"
+  ],
+  "num_features": 43,
+  "imbalance_method": "smote",
+  "dataset_name": "demo_transactions.csv",
+  "training_duration_seconds": 0.6945491000000175,
+  "metrics": {
+    "accuracy": 0.92,
+    "precision": 0.6,
+    "recall": 0.47368421052631576,
+    "f1_score": 0.5294117647058824,
+    "roc_auc": 0.747891829020064,
+    "pr_auc": 0.40842105263157896,
+    "true_negatives": 175,
+    "false_positives": 6,
+    "false_negatives": 10,
+    "true_positives": 9,
+    "false_positive_rate": 0.03314917127071823,
+    "false_negative_rate": 0.5263157894736842,
+    "brier_score": 0.06481918888873048
+  },
+  "metrics_at_default_threshold": {
+    "accuracy": 0.925,
+    "precision": 0.6666666666666666,
+    "recall": 0.42105263157894735,
+    "f1_score": 0.5161290322580645,
+    "roc_auc": 0.747891829020064,
+    "pr_auc": 0.40842105263157896,
+    "true_negatives": 177,
+    "false_positives": 4,
+    "false_negatives": 11,
+    "true_positives": 8,
+    "false_positive_rate": 0.022099447513812154,
+    "false_negative_rate": 0.5789473684210527,
+    "brier_score": 0.06481918888873048
+  },
+  "threshold": 0.1906143495087814,
+  "threshold_selection": {
+    "threshold": 0.1906143495087814,
+    "strategy": "f1",
+    "score": 0.4966442953020134,
+    "precision": 0.5,
+    "recall": 0.49333333333333335
+  },
+  "options": {
+    "cross_validate": true,
+    "tune": false,
+    "calibrate": true,
+    "optimise_threshold": true,
+    "threshold_strategy": "f1",
+    "cv_folds": 5,
+    "tune_iterations": 8
+  },
+  "best_params": null,
+  "tuning_cv_pr_auc": null,
+  "cross_validation": {
+    "n_splits": 5,
+    "metrics": {
+      "precision": {
+        "mean": 0.45064477049400997,
+        "std": 0.08602549412366939
+      },
+      "recall": {
+        "mean": 0.5466666666666666,
+        "std": 0.0979795897113271
+      },
+      "f1": {
+        "mean": 0.4916798011070457,
+        "std": 0.08548987842320402
+      },
+      "roc_auc": {
+        "mean": 0.7943908045977011,
+        "std": 0.060408719323673254
+      },
+      "pr_auc": {
+        "mean": 0.4206261725537527,
+        "std": 0.12400237989706815
+      }
+    }
+  },
+  "calibration": {
+    "method": "sigmoid",
+    "fitted_on": "out-of-fold training predictions",
+    "brier_before": 0.07787502834467121,
+    "brier_after": 0.06481918888873048
+  },
+  "curves": {
+    "roc": {
+      "fpr": [
+        0.0,
+        0.022099447513812154,
+        0.027624309392265192,
+        0.03867403314917127,
+        0.055248618784530384,
+        0.055248618784530384,
+        0.07734806629834254,
+        0.1270718232044199,
+        0.143646408839779,
+        1.0
+      ],
+      "tpr": [
+        0.0,
+        0.42105263157894735,
+        0.47368421052631576,
+        0.47368421052631576,
+        0.5263157894736842,
+        0.5789473684210527,
+        0.5789473684210527,
+        0.5789473684210527,
+        0.5789473684210527,
+        1.0
+      ],
+      "auc": 0.747891829020064
+    },
+    "pr": {
+      "recall": [
+        1.0,
+        0.5789473684210527,
+        0.5789473684210527,
+        0.5789473684210527,
+        0.5789473684210527,
+        0.5263157894736842,
+        0.47368421052631576,
+        0.47368421052631576,
+        0.47368421052631576,
+        0.42105263157894735,
+        0.0
+      ],
+      "precision": [
+        0.095,
+        0.2972972972972973,
+        0.3235294117647059,
+        0.44,
+        0.5238095238095238,
+        0.5,
+        0.5625,
+        0.6,
+        0.6428571428571429,
+        0.6666666666666666,
+        1.0
+      ],
+      "auc": 0.40842105263157896
+    },
+    "calibration": {
+      "prob_pred": [
+        0.03180690982037654,
+        0.15483359711513972,
+        0.4328043164193587
+      ],
+      "prob_true": [
+        0.049079754601226995,
+        0.058823529411764705,
+        0.5
+      ]
+    },
+    "n_test": 200,
+    "n_test_fraud": 19
+  },
+  "version": 3,
+  "sha256": "b38580aa33c84bf031ee0c4280dcb14b84fdc1e0c0a40141c1a25a233036795e"
+}

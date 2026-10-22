@@ -1,0 +1,1001 @@
+transaction_id,customer_id,customer_name,card_last4,amount,transaction_time,merchant,merchant_category,location,transaction_type,device,is_fraud
+TXN00629,CUST022,Rajesh Basnet,6367,2772.09,2026-08-18 20:21:09,Yeti Fashion,Clothing & Apparel,Butwal,Online,Card Terminal,0
+TXN00536,CUST019,Deepak Magar,2165,12242.25,2026-08-28 07:50:08,Electronics Store,Electronics,Birgunj,Online,POS Terminal,1
+TXN00880,CUST031,Bandana Lama,3522,5177.99,2026-08-23 23:15:09,Alpha Pharmacy,Pharmacy,Dharan,Mobile Payment,Web Browser,0
+TXN00796,CUST028,Kiran Basnet,6897,18149.77,2026-09-16 03:12:21,Yeti Airlines,Travel,Lalitpur,ATM Withdrawal,POS Terminal,1
+TXN00439,CUST016,Roshan Bhattarai,6951,855.31,2026-09-24 20:08:54,Kathmandu University Fees,Education,Dharan,POS,Mobile App,0
+TXN00818,CUST029,Suresh Khadka,8543,1241.52,2026-09-24 16:36:52,NTC Recharge,Utilities,Birgunj,Online,Card Terminal,0
+TXN00799,CUST028,Kiran Basnet,6897,548.86,2026-08-12 11:58:54,Grande Hospital,Healthcare,Itahari,Online,ATM,0
+TXN00528,CUST019,Deepak Magar,2165,13838.57,2026-09-06 22:40:29,CG Digital,Electronics,Dhangadhi,Online,Web Browser,1
+TXN00767,CUST027,Ramesh Sharma,2858,24019.38,2026-10-05 10:31:19,Kathmandu University Fees,Education,Nepalgunj,Mobile Payment,Web Browser,0
+TXN00649,CUST022,Rajesh Basnet,6367,471.27,2026-08-27 15:08:09,Yeti Fashion,Clothing & Apparel,Butwal,Online,Card Terminal,0
+TXN00515,CUST018,Rajesh Chhetri,3115,1515.7,2026-09-29 12:57:36,Salesberry,Grocery,Lalitpur,POS,ATM,0
+TXN00567,CUST020,Yubraj Karki,4332,763.57,2026-09-05 19:44:30,NTC Recharge,Utilities,Biratnagar,POS,ATM,0
+TXN00153,CUST006,Bikash Basnet,6770,746.57,2026-09-27 22:15:37,QFX Cinemas,Entertainment,Butwal,Mobile Payment,Web Browser,0
+TXN00598,CUST020,Yubraj Karki,4332,1720.44,2026-09-06 14:37:45,Yeti Fashion,Clothing & Apparel,Biratnagar,Online,ATM,0
+TXN00865,CUST031,Bandana Lama,3522,3928.09,2026-08-24 18:47:11,Nepal Electricity Authority,Utilities,Dharan,Online,Mobile App,0
+TXN00140,CUST005,Ashok Gurung,1899,793.27,2026-09-29 19:45:17,CG Digital,Electronics,Bharatpur,POS,Card Terminal,0
+TXN00465,CUST017,Sarmila Poudel,4837,1144.6,2026-08-27 07:35:11,Grande Hospital,Healthcare,Biratnagar,POS,Mobile App,0
+TXN00028,CUST002,Sanjay Chhetri,6594,5717.59,2026-08-18 08:47:43,Foodmandu,Online Retail,Birgunj,International,Mobile App,0
+TXN00783,CUST028,Kiran Basnet,6897,1156.44,2026-08-31 20:42:11,Yeti Airlines,Travel,Birgunj,Online,ATM,0
+TXN00473,CUST017,Sarmila Poudel,4837,2669.67,2026-09-06 21:04:22,NTC Recharge,Utilities,Biratnagar,POS,Mobile App,0
+TXN00243,CUST009,Menuka Acharya,8022,898.87,2026-08-16 17:47:16,Sajha Fuel Station,Fuel,Pokhara,POS,Web Browser,0
+TXN00654,CUST022,Rajesh Basnet,4986,1531.21,2026-08-16 22:08:32,Grande Hospital,Healthcare,Butwal,POS,Card Terminal,0
+TXN00955,CUST034,Sarita KC,8313,6502.4,2026-08-21 15:57:08,SastoDeal,Online Retail,Nepalgunj,Online,Mobile App,0
+TXN00596,CUST020,Yubraj Karki,3696,2069.46,2026-09-04 15:50:59,Foodmandu,Online Retail,Dhangadhi,Online,Card Terminal,1
+TXN00030,CUST002,Sanjay Chhetri,6594,6801.7,2026-09-13 19:20:41,SastoDeal,Online Retail,Dhangadhi,POS,Web Browser,1
+TXN00529,CUST019,Deepak Magar,2165,12013.38,2026-08-27 09:56:28,Bajeko Sekuwa,Restaurant,Lalitpur,Mobile Payment,Web Browser,0
+TXN00065,CUST003,Sabitri Karki,3750,2755.66,2026-08-24 20:37:31,Norvic Hospital,Healthcare,Birgunj,Online,Mobile App,0
+TXN00856,CUST030,Kalpana Basnet,9590,1721.34,2026-09-15 16:39:49,NTC Recharge,Utilities,Hetauda,Mobile Payment,ATM,0
+TXN00275,CUST010,Rajesh Rai,3912,5638.82,2026-10-03 11:10:21,Alpha Pharmacy,Pharmacy,Pokhara,Online,Mobile App,0
+TXN00841,CUST030,Kalpana Basnet,1323,1422.18,2026-10-06 11:54:01,Nepal Oil Corporation Pump,Fuel,Hetauda,Online,ATM,0
+TXN00462,CUST017,Sarmila Poudel,3886,1178.21,2026-09-29 20:15:09,NTC Recharge,Utilities,Biratnagar,Online,POS Terminal,0
+TXN00789,CUST028,Kiran Basnet,6897,870.14,2026-09-10 17:27:40,Buddha Air,Travel,Birgunj,Online,ATM,0
+TXN00723,CUST026,Renuka Adhikari,1124,8796.59,2026-08-24 07:50:47,OR2K,Restaurant,Janakpur,Mobile Payment,Web Browser,0
+TXN00150,CUST005,Ashok Gurung,1899,972.23,2026-09-23 06:40:51,Foodmandu,Online Retail,Bharatpur,Mobile Payment,Card Terminal,0
+TXN00262,CUST010,Rajesh Rai,3912,5697.44,2026-08-26 16:29:57,NTC Recharge,Utilities,Pokhara,POS,Mobile App,0
+TXN00418,CUST015,Nabin Rai,6267,664.1,2026-09-12 23:43:34,Big Mart,Grocery,Biratnagar,Online,Mobile App,0
+TXN00106,CUST003,Sabitri Karki,3750,27219.22,2026-09-09 22:14:51,Annapurna Gold House,Jewelry,Bhaktapur,ATM Withdrawal,ATM,1
+TXN00902,CUST033,Diwas Gurung,6929,5194.79,2026-09-12 15:22:48,Salesberry,Grocery,Dharan,Online,Card Terminal,0
+TXN00415,CUST015,Nabin Rai,8955,706.36,2026-08-21 10:14:20,Foodmandu,Online Retail,Biratnagar,International,Web Browser,0
+TXN00498,CUST018,Rajesh Chhetri,0803,2253.9,2026-08-14 19:42:47,Big Mart,Grocery,Kathmandu,Mobile Payment,ATM,0
+TXN00662,CUST022,Rajesh Basnet,4986,309.53,2026-09-29 22:22:32,Yeti Fashion,Clothing & Apparel,Butwal,POS,Card Terminal,0
+TXN00699,CUST025,Pramod Poudel,7450,3224.61,2026-09-21 16:06:06,Daraz Nepal,Online Retail,Dharan,Mobile Payment,Mobile App,0
+TXN00947,CUST034,Sarita KC,8313,7294.77,2026-08-28 17:41:51,Nepal Oil Corporation Pump,Fuel,Nepalgunj,Online,ATM,0
+TXN00440,CUST016,Roshan Bhattarai,6951,1372.79,2026-09-26 07:06:02,Daraz Nepal,Online Retail,Dharan,International,Mobile App,0
+TXN00149,CUST005,Ashok Gurung,1899,5000.0,2026-09-20 08:31:26,Foodmandu,Online Retail,Bharatpur,ATM Withdrawal,ATM,0
+TXN00035,CUST002,Sanjay Chhetri,6594,5000.0,2026-09-11 09:32:58,Buddha Air,Travel,Birgunj,ATM Withdrawal,ATM,0
+TXN00273,CUST010,Rajesh Rai,8903,4547.41,2026-10-01 14:22:55,NTC Recharge,Utilities,Pokhara,Mobile Payment,Mobile App,0
+TXN00228,CUST009,Menuka Acharya,8022,1680.47,2026-08-28 13:52:04,Sajha Fuel Station,Fuel,Hetauda,Online,ATM,0
+TXN00249,CUST009,Menuka Acharya,8022,1039.25,2026-09-30 12:06:01,British Council,Education,Hetauda,POS,ATM,0
+TXN00682,CUST024,Naresh Gurung,6018,1748.0,2026-09-23 08:49:05,QFX Cinemas,Entertainment,Butwal,Online,Card Terminal,0
+TXN00524,CUST019,Deepak Magar,2165,9555.89,2026-08-23 17:26:52,Home Decor Nepal,Home Goods,Lalitpur,Mobile Payment,Web Browser,0
+TXN00027,CUST002,Sanjay Chhetri,9798,1677.89,2026-09-19 17:28:38,Himalayan Java,Restaurant,Dhangadhi,POS,POS Terminal,0
+TXN00355,CUST012,Nabin Lama,0251,7101.03,2026-08-30 12:22:19,Annapurna Gold House,Jewelry,Kathmandu,POS,Mobile App,0
+TXN00307,CUST010,Rajesh Rai,8903,4911.11,2026-09-12 18:59:55,Neoteric Solution,Electronics,Pokhara,Mobile Payment,Mobile App,0
+TXN00696,CUST025,Pramod Poudel,7450,21822.97,2026-08-21 16:11:32,Electronics Store,Electronics,Dharan,Online,Mobile App,0
+TXN00024,CUST002,Sanjay Chhetri,6594,8172.46,2026-09-18 22:59:19,QFX Cinemas,Entertainment,Dhangadhi,Online,POS Terminal,0
+TXN00436,CUST016,Roshan Bhattarai,6951,474.51,2026-09-01 19:22:52,Salesberry,Grocery,Dharan,Online,Mobile App,0
+TXN00281,CUST010,Rajesh Rai,3912,3285.35,2026-09-12 13:16:09,Nepal Chemist,Pharmacy,Pokhara,POS,Mobile App,0
+TXN00907,CUST033,Diwas Gurung,9201,5697.99,2026-09-30 17:18:04,Big Mart,Grocery,Dharan,Online,Card Terminal,0
+TXN00538,CUST019,Deepak Magar,1476,11029.53,2026-09-22 08:53:43,Foodmandu,Online Retail,Lalitpur,International,Mobile App,0
+TXN00772,CUST027,Ramesh Sharma,3898,8298.23,2026-08-20 13:26:05,Sagarmatha Jewellers,Jewelry,Nepalgunj,Mobile Payment,Web Browser,0
+TXN00226,CUST009,Menuka Acharya,8022,2268.94,2026-08-11 15:33:52,Nepal Oil Corporation Pump,Fuel,Hetauda,Online,ATM,0
+TXN00101,CUST003,Sabitri Karki,3750,2127.97,2026-09-04 18:32:59,Annapurna Gold House,Jewelry,Birgunj,Online,Mobile App,0
+TXN00020,CUST001,Roshan Rai,4352,6774.36,2026-08-16 11:57:31,Living Style,Home Goods,Pokhara,Online,ATM,0
+TXN00523,CUST018,Rajesh Chhetri,3115,2662.0,2026-09-01 11:35:33,Big Mart,Grocery,Lalitpur,Mobile Payment,ATM,0
+TXN00714,CUST025,Pramod Poudel,7450,146624.67,2026-09-17 01:48:19,Annapurna Gold House,Jewelry,Biratnagar,Online,POS Terminal,1
+TXN00279,CUST010,Rajesh Rai,3912,5874.89,2026-10-06 13:42:22,Nepal Electricity Authority,Utilities,Pokhara,Online,Mobile App,0
+TXN00484,CUST018,Rajesh Chhetri,3115,2725.64,2026-09-03 17:54:59,Bhatbhateni Supermarket,Grocery,Lalitpur,Mobile Payment,ATM,0
+TXN00659,CUST022,Rajesh Basnet,7606,1952.25,2026-08-12 21:11:34,United Colors Outlet,Clothing & Apparel,Butwal,Mobile Payment,Card Terminal,0
+TXN00286,CUST010,Rajesh Rai,8903,8820.05,2026-08-24 11:28:46,Nepal Electricity Authority,Utilities,Pokhara,POS,Mobile App,0
+TXN00803,CUST028,Kiran Basnet,6897,1073.05,2026-08-27 17:19:02,Norvic Hospital,Healthcare,Itahari,POS,ATM,0
+TXN00958,CUST034,Sarita KC,8313,8207.75,2026-08-20 14:35:29,Sajha Fuel Station,Fuel,Nepalgunj,Mobile Payment,Mobile App,0
+TXN00333,CUST012,Nabin Lama,4342,5846.44,2026-10-03 16:33:45,Annapurna Gold House,Jewelry,Kathmandu,Online,Mobile App,0
+TXN00638,CUST022,Rajesh Basnet,6367,566.68,2026-10-04 11:33:53,Annapurna Gold House,Jewelry,Butwal,Online,Card Terminal,0
+TXN00611,CUST021,Ganesh Shrestha,0410,27167.04,2026-09-06 01:34:42,Yeti Airlines,Travel,Kathmandu,ATM Withdrawal,Web Browser,1
+TXN00532,CUST019,Deepak Magar,1476,10000.0,2026-09-01 12:02:31,SastoDeal,Online Retail,Dharan,ATM Withdrawal,ATM,0
+TXN00023,CUST002,Sanjay Chhetri,6594,6183.66,2026-10-06 13:22:34,Nepal Electricity Authority,Utilities,Dhangadhi,Online,POS Terminal,0
+TXN00051,CUST002,Sanjay Chhetri,6594,50.0,2026-08-26 15:49:55,Himalayan Java,Restaurant,Birgunj,Online,ATM,0
+TXN00090,CUST003,Sabitri Karki,8502,1732.72,2026-09-06 17:47:22,Sagarmatha Jewellers,Jewelry,Birgunj,POS,Mobile App,0
+TXN00520,CUST018,Rajesh Chhetri,3115,2762.38,2026-08-21 10:41:07,Bajeko Sekuwa,Restaurant,Kathmandu,Online,ATM,0
+TXN00540,CUST019,Deepak Magar,1476,7178.47,2026-08-13 19:43:21,Himalayan Java,Restaurant,Lalitpur,Online,Web Browser,0
+TXN00509,CUST018,Rajesh Chhetri,0803,2085.01,2026-09-21 14:57:09,OR2K,Restaurant,Lalitpur,POS,Web Browser,0
+TXN00284,CUST010,Rajesh Rai,3912,3755.09,2026-09-20 19:41:47,NTC Recharge,Utilities,Pokhara,Online,Mobile App,0
+TXN00113,CUST004,Milan Poudel,1713,7694.71,2026-08-20 08:29:36,Daraz Nepal,Online Retail,Nepalgunj,POS,Mobile App,0
+TXN00305,CUST010,Rajesh Rai,8903,6933.77,2026-09-15 13:56:37,Neoteric Solution,Electronics,Pokhara,Mobile Payment,Mobile App,0
+TXN00166,CUST006,Bikash Basnet,6770,16122.59,2026-09-19 00:50:25,Daraz Nepal,Online Retail,Janakpur,International,POS Terminal,1
+TXN00760,CUST027,Ramesh Sharma,3898,4217.82,2026-08-16 09:14:33,Himalayan Java,Restaurant,Nepalgunj,POS,Web Browser,0
+TXN00062,CUST003,Sabitri Karki,3750,2824.15,2026-09-13 11:43:32,Norvic Hospital,Healthcare,Birgunj,POS,Mobile App,0
+TXN00367,CUST013,Kamala Rai,4708,4208.48,2026-09-20 09:55:42,Bajeko Sekuwa,Restaurant,Pokhara,Mobile Payment,POS Terminal,0
+TXN00313,CUST011,Bikash Chhetri,6246,165.81,2026-09-29 16:48:46,Yeti Airlines,Travel,Dharan,POS,Card Terminal,0
+TXN00741,CUST026,Renuka Adhikari,1124,8850.15,2026-08-31 12:56:51,Foodmandu,Online Retail,Janakpur,POS,POS Terminal,0
+TXN00141,CUST005,Ashok Gurung,6561,3455.33,2026-10-04 02:37:36,Neoteric Solution,Electronics,Janakpur,Mobile Payment,Mobile App,1
+TXN00663,CUST023,Shanti Acharya,2531,52712.72,2026-09-23 00:39:09,SastoDeal,Online Retail,Birgunj,Online,Card Terminal,1
+TXN00680,CUST024,Naresh Gurung,6018,1171.5,2026-08-09 09:46:11,Fun World,Entertainment,Kathmandu,POS,Card Terminal,0
+TXN00768,CUST027,Ramesh Sharma,3898,6631.7,2026-09-21 14:09:46,Electronics Store,Electronics,Dhangadhi,Online,Mobile App,1
+TXN00128,CUST004,Milan Poudel,8056,6731.3,2026-08-20 12:44:01,Yeti Airlines,Travel,Nepalgunj,Online,Mobile App,0
+TXN00111,CUST004,Milan Poudel,1713,5779.32,2026-08-30 16:03:55,Yeti Airlines,Travel,Nepalgunj,POS,Mobile App,0
+TXN00343,CUST012,Nabin Lama,4342,32869.66,2026-08-15 18:13:51,Electronics Store,Electronics,Kathmandu,POS,Mobile App,0
+TXN00623,CUST022,Rajesh Basnet,4986,1296.63,2026-08-23 12:16:42,Sagarmatha Jewellers,Jewelry,Dharan,Mobile Payment,Card Terminal,0
+TXN00512,CUST018,Rajesh Chhetri,0645,51254.65,2026-09-06 03:10:05,Annapurna Gold House,Jewelry,Bhaktapur,International,Card Terminal,1
+TXN00376,CUST013,Kamala Rai,4708,4275.18,2026-09-23 18:31:11,OR2K,Restaurant,Pokhara,POS,POS Terminal,0
+TXN00479,CUST018,Rajesh Chhetri,0803,1532.6,2026-09-15 16:37:43,Bajeko Sekuwa,Restaurant,Birgunj,Mobile Payment,ATM,0
+TXN00105,CUST003,Sabitri Karki,3750,2554.97,2026-09-18 15:04:19,Himalayan Java,Restaurant,Birgunj,Mobile Payment,Mobile App,0
+TXN00431,CUST016,Roshan Bhattarai,6951,956.6,2026-09-03 09:47:29,Big Mart,Grocery,Itahari,Mobile Payment,Mobile App,0
+TXN00036,CUST002,Sanjay Chhetri,6594,7907.68,2026-09-16 16:33:57,Bajeko Sekuwa,Restaurant,Dhangadhi,Mobile Payment,POS Terminal,0
+TXN00014,CUST001,Roshan Rai,4352,16316.47,2026-08-23 16:28:02,Living Style,Home Goods,Pokhara,Online,ATM,0
+TXN00620,CUST021,Ganesh Shrestha,0410,1113.27,2026-10-07 17:40:23,NTC Recharge,Utilities,Kathmandu,Online,Card Terminal,0
+TXN00574,CUST020,Yubraj Karki,4332,3620.56,2026-09-24 19:33:37,NTC Recharge,Utilities,Biratnagar,Online,ATM,0
+TXN00984,CUST035,Ashok KC,9121,10889.58,2026-08-11 02:50:32,Daraz Nepal,Online Retail,Biratnagar,Online,Mobile App,0
+TXN00862,CUST031,Bandana Lama,3522,4980.89,2026-09-14 10:23:11,Kathmandu University Fees,Education,Dharan,Online,Web Browser,0
+TXN00274,CUST010,Rajesh Rai,8903,7136.41,2026-08-13 18:05:24,Nepal Chemist,Pharmacy,Pokhara,Online,Mobile App,0
+TXN00775,CUST027,Ramesh Sharma,3898,10641.65,2026-09-30 08:14:57,Annapurna Gold House,Jewelry,Nepalgunj,POS,Mobile App,1
+TXN00527,CUST019,Deepak Magar,1476,147584.94,2026-09-16 21:04:55,Pokhara Travels,Travel,Dhangadhi,Online,POS Terminal,1
+TXN00937,CUST034,Sarita KC,1773,51078.63,2026-09-28 21:51:32,Electronics Store,Electronics,Nepalgunj,Online,Mobile App,0
+TXN00554,CUST019,Deepak Magar,1476,5630.68,2026-09-05 14:21:37,Himalayan Java,Restaurant,Dharan,Online,Web Browser,0
+TXN00490,CUST018,Rajesh Chhetri,0803,20000.0,2026-09-13 08:16:11,Bajeko Sekuwa,Restaurant,Lalitpur,ATM Withdrawal,ATM,0
+TXN00266,CUST010,Rajesh Rai,3912,2000.0,2026-09-15 11:39:20,Neoteric Solution,Electronics,Pokhara,ATM Withdrawal,ATM,0
+TXN00392,CUST014,Renuka Bista,1646,6080.32,2026-08-16 00:51:28,Foodmandu,Online Retail,Janakpur,Mobile Payment,Web Browser,1
+TXN00570,CUST020,Yubraj Karki,4332,1924.8,2026-09-10 13:14:16,Yeti Fashion,Clothing & Apparel,Biratnagar,Mobile Payment,Web Browser,0
+TXN00048,CUST002,Sanjay Chhetri,6594,9266.35,2026-08-31 13:30:16,Nepal Electricity Authority,Utilities,Birgunj,Mobile Payment,Card Terminal,0
+TXN00948,CUST034,Sarita KC,1773,5000.0,2026-08-25 16:30:48,Kathmandu University Fees,Education,Biratnagar,ATM Withdrawal,ATM,0
+TXN00595,CUST020,Yubraj Karki,3696,2822.68,2026-09-25 12:29:14,SastoDeal,Online Retail,Biratnagar,Online,ATM,0
+TXN00897,CUST033,Diwas Gurung,6929,3588.76,2026-08-17 06:29:37,Salesberry,Grocery,Dharan,Mobile Payment,Card Terminal,0
+TXN00748,CUST027,Ramesh Sharma,3898,2393.73,2026-09-10 02:42:07,OR2K,Restaurant,Nepalgunj,Mobile Payment,Web Browser,0
+TXN00169,CUST007,Roshan Subedi,2522,932.97,2026-09-06 17:36:57,Nepal Electricity Authority,Utilities,Kathmandu,Mobile Payment,POS Terminal,0
+TXN00451,CUST017,Sarmila Poudel,4837,1750.43,2026-08-19 16:29:12,NTC Recharge,Utilities,Biratnagar,POS,Mobile App,0
+TXN00358,CUST013,Kamala Rai,8864,2429.62,2026-08-15 14:10:18,United Colors Outlet,Clothing & Apparel,Biratnagar,POS,POS Terminal,0
+TXN00142,CUST005,Ashok Gurung,6561,8529.67,2026-10-04 22:12:08,Daraz Nepal,Online Retail,Birgunj,International,ATM,1
+TXN00446,CUST016,Roshan Bhattarai,6951,16734.93,2026-08-12 03:53:51,Daraz Nepal,Online Retail,Butwal,Online,Card Terminal,1
+TXN00899,CUST033,Diwas Gurung,6929,2274.23,2026-08-29 11:31:35,CG Digital,Electronics,Dharan,Online,Card Terminal,0
+TXN00506,CUST018,Rajesh Chhetri,0803,3186.27,2026-08-28 17:47:23,Salesberry,Grocery,Lalitpur,Mobile Payment,ATM,0
+TXN00276,CUST010,Rajesh Rai,3912,5562.93,2026-08-20 19:55:23,NTC Recharge,Utilities,Pokhara,Online,Mobile App,0
+TXN00003,CUST001,Roshan Rai,9325,5930.29,2026-09-23 15:27:37,QFX Cinemas,Entertainment,Pokhara,POS,Web Browser,0
+TXN00109,CUST003,Sabitri Karki,8502,1453.01,2026-08-24 16:51:19,OR2K,Restaurant,Birgunj,Mobile Payment,Mobile App,0
+TXN00365,CUST013,Kamala Rai,4708,8099.92,2026-08-24 13:35:52,Kathmandu University Fees,Education,Pokhara,Online,POS Terminal,0
+TXN00158,CUST006,Bikash Basnet,4719,733.57,2026-09-30 20:11:46,Fun World,Entertainment,Butwal,POS,Web Browser,0
+TXN00224,CUST009,Menuka Acharya,8022,1597.44,2026-10-03 13:22:14,NTC Recharge,Utilities,Pokhara,Online,ATM,0
+TXN00130,CUST004,Milan Poudel,8056,13137.13,2026-08-26 13:11:48,Pokhara Travels,Travel,Nepalgunj,Online,Mobile App,0
+TXN00968,CUST034,Sarita KC,8313,6576.84,2026-09-28 16:56:45,Foodmandu,Online Retail,Nepalgunj,International,Mobile App,0
+TXN00812,CUST029,Suresh Khadka,6580,965.32,2026-10-04 15:41:27,British Council,Education,Birgunj,Mobile Payment,Card Terminal,0
+TXN00672,CUST023,Shanti Acharya,2531,2298.44,2026-08-19 22:01:10,Electronics Store,Electronics,Biratnagar,Online,Mobile App,0
+TXN00721,CUST026,Renuka Adhikari,1124,8778.15,2026-10-03 19:41:01,Bajeko Sekuwa,Restaurant,Janakpur,POS,POS Terminal,0
+TXN00258,CUST009,Menuka Acharya,8022,10000.0,2026-10-06 21:50:38,Nepal Oil Corporation Pump,Fuel,Pokhara,ATM Withdrawal,ATM,0
+TXN00312,CUST011,Bikash Chhetri,6246,682.09,2026-08-28 10:01:49,Pokhara Travels,Travel,Dharan,POS,Card Terminal,0
+TXN00052,CUST002,Sanjay Chhetri,9798,3490.71,2026-08-20 17:18:45,Fun World,Entertainment,Birgunj,Online,Web Browser,0
+TXN00138,CUST005,Ashok Gurung,1899,1008.83,2026-08-30 00:15:29,Foodmandu,Online Retail,Bharatpur,Mobile Payment,Card Terminal,0
+TXN00894,CUST032,Kabita Shrestha,6132,1135.74,2026-08-16 14:58:27,QFX Cinemas,Entertainment,Birgunj,Online,POS Terminal,0
+TXN00990,CUST035,Ashok KC,0474,15331.92,2026-08-16 18:11:01,Sagarmatha Jewellers,Jewelry,Janakpur,Online,Mobile App,0
+TXN00704,CUST025,Pramod Poudel,7450,6659.1,2026-08-15 18:27:02,Pokhara Travels,Travel,Dharan,Mobile Payment,Mobile App,0
+TXN00853,CUST030,Kalpana Basnet,9590,5000.0,2026-09-05 10:38:16,Fun World,Entertainment,Hetauda,ATM Withdrawal,ATM,0
+TXN00918,CUST033,Diwas Gurung,7075,3036.88,2026-08-09 06:21:32,Bhatbhateni Supermarket,Grocery,Dharan,POS,Card Terminal,0
+TXN00144,CUST005,Ashok Gurung,6561,939.03,2026-09-29 07:05:45,SastoDeal,Online Retail,Bharatpur,POS,Card Terminal,0
+TXN00648,CUST022,Rajesh Basnet,4986,2464.14,2026-09-27 17:22:51,Annapurna Gold House,Jewelry,Butwal,Mobile Payment,Mobile App,0
+TXN00978,CUST035,Ashok KC,9121,10730.28,2026-08-25 11:41:35,Foodmandu,Online Retail,Janakpur,POS,Mobile App,0
+TXN00940,CUST034,Sarita KC,1773,5354.27,2026-09-01 06:43:49,Kathmandu University Fees,Education,Biratnagar,POS,Mobile App,0
+TXN00001,CUST001,Roshan Rai,4352,4065.66,2026-10-08 10:31:47,Daraz Nepal,Online Retail,Pokhara,Mobile Payment,Mobile App,0
+TXN00833,CUST030,Kalpana Basnet,8282,2416.16,2026-08-24 19:11:02,Buddha Air,Travel,Hetauda,Mobile Payment,ATM,0
+TXN00920,CUST033,Diwas Gurung,6929,5217.75,2026-10-03 13:47:12,Home Decor Nepal,Home Goods,Dharan,Online,Card Terminal,0
+TXN00539,CUST019,Deepak Magar,2165,10195.51,2026-10-03 21:25:44,SastoDeal,Online Retail,Lalitpur,Online,Web Browser,0
+TXN00924,CUST033,Diwas Gurung,6929,4741.92,2026-08-26 22:35:32,Neoteric Solution,Electronics,Dharan,Online,Card Terminal,0
+TXN00094,CUST003,Sabitri Karki,8502,1457.01,2026-08-14 08:24:00,SastoDeal,Online Retail,Birgunj,POS,Mobile App,0
+TXN00810,CUST029,Suresh Khadka,6580,586.31,2026-09-01 18:20:02,British Council,Education,Birgunj,POS,Card Terminal,0
+TXN00996,CUST035,Ashok KC,3705,9099.27,2026-08-18 17:59:19,Sagarmatha Jewellers,Jewelry,Janakpur,POS,Mobile App,0
+TXN00492,CUST018,Rajesh Chhetri,3115,3273.28,2026-09-10 11:56:24,Annapurna Gold House,Jewelry,Lalitpur,Mobile Payment,ATM,0
+TXN00633,CUST022,Rajesh Basnet,7606,1673.44,2026-08-10 01:03:06,Nepal Electricity Authority,Utilities,Butwal,Mobile Payment,Card Terminal,0
+TXN00116,CUST004,Milan Poudel,8056,50.0,2026-09-30 11:50:13,Foodmandu,Online Retail,Nepalgunj,Online,Card Terminal,0
+TXN00271,CUST010,Rajesh Rai,8903,2286.85,2026-09-30 12:57:54,NTC Recharge,Utilities,Pokhara,POS,Mobile App,0
+TXN00851,CUST030,Kalpana Basnet,8282,1716.16,2026-10-01 07:10:12,Pokhara Travels,Travel,Hetauda,POS,ATM,0
+TXN00497,CUST018,Rajesh Chhetri,0645,40560.3,2026-08-22 04:38:16,Sagarmatha Jewellers,Jewelry,Butwal,Online,Mobile App,1
+TXN00855,CUST030,Kalpana Basnet,1323,1573.04,2026-09-16 13:40:35,Buddha Air,Travel,Hetauda,Mobile Payment,ATM,0
+TXN00319,CUST011,Bikash Chhetri,6246,543.89,2026-09-21 19:51:03,Pokhara Travels,Travel,Dharan,POS,Card Terminal,0
+TXN00225,CUST009,Menuka Acharya,8022,1051.26,2026-10-01 15:42:22,Kathmandu University Fees,Education,Hetauda,Online,ATM,0
+TXN00552,CUST019,Deepak Magar,2165,5760.11,2026-10-05 17:19:39,SastoDeal,Online Retail,Dhangadhi,Online,Mobile App,1
+TXN00887,CUST032,Kabita Shrestha,6815,1039.07,2026-09-19 15:27:16,Bhatbhateni Supermarket,Grocery,Pokhara,Online,POS Terminal,0
+TXN00619,CUST021,Ganesh Shrestha,0410,1865.65,2026-09-15 22:28:39,Nepal Electricity Authority,Utilities,Kathmandu,Online,Card Terminal,0
+TXN00038,CUST002,Sanjay Chhetri,9798,9730.18,2026-08-28 17:13:49,NTC Recharge,Utilities,Dhangadhi,Online,POS Terminal,0
+TXN00961,CUST034,Sarita KC,8313,8662.29,2026-08-18 06:34:23,Nepal Oil Corporation Pump,Fuel,Biratnagar,POS,Mobile App,0
+TXN00525,CUST019,Deepak Magar,1476,5531.08,2026-08-31 02:54:26,Living Style,Home Goods,Dharan,Mobile Payment,Web Browser,0
+TXN00825,CUST029,Suresh Khadka,9726,878.49,2026-10-02 19:22:18,NTC Recharge,Utilities,Birgunj,Online,Card Terminal,0
+TXN00204,CUST007,Roshan Subedi,2522,777.49,2026-08-13 01:26:28,Nepal Electricity Authority,Utilities,Kathmandu,Mobile Payment,POS Terminal,0
+TXN00213,CUST008,Ramesh Acharya,8318,3015.99,2026-08-20 11:57:28,Yeti Fashion,Clothing & Apparel,Butwal,Online,POS Terminal,0
+TXN00121,CUST004,Milan Poudel,1713,12302.75,2026-09-17 14:35:36,Grande Hospital,Healthcare,Nepalgunj,Mobile Payment,ATM,0
+TXN00794,CUST028,Kiran Basnet,6897,1043.08,2026-09-11 12:30:19,Grande Hospital,Healthcare,Birgunj,Mobile Payment,ATM,0
+TXN00735,CUST026,Renuka Adhikari,0828,9520.82,2026-08-28 08:18:29,OR2K,Restaurant,Janakpur,POS,POS Terminal,0
+TXN00477,CUST018,Rajesh Chhetri,0803,983.05,2026-08-24 08:33:27,Sagarmatha Jewellers,Jewelry,Biratnagar,POS,ATM,0
+TXN00916,CUST033,Diwas Gurung,9201,2848.06,2026-09-08 22:11:30,Electronics Store,Electronics,Dharan,Mobile Payment,Card Terminal,0
+TXN00331,CUST012,Nabin Lama,9669,5527.81,2026-09-27 17:49:37,Bajeko Sekuwa,Restaurant,Kathmandu,POS,ATM,0
+TXN00486,CUST018,Rajesh Chhetri,3115,2556.39,2026-09-16 18:05:13,Bajeko Sekuwa,Restaurant,Lalitpur,Online,ATM,0
+TXN00545,CUST019,Deepak Magar,2165,44769.49,2026-09-07 20:10:35,Electronics Store,Electronics,Lalitpur,Mobile Payment,Web Browser,1
+TXN00572,CUST020,Yubraj Karki,3696,2945.47,2026-08-24 10:38:08,Yeti Fashion,Clothing & Apparel,Biratnagar,Online,ATM,0
+TXN00831,CUST030,Kalpana Basnet,1323,1638.05,2026-08-09 12:40:40,QFX Cinemas,Entertainment,Hetauda,Online,ATM,0
+TXN00908,CUST033,Diwas Gurung,7075,10000.0,2026-09-23 20:29:46,Bhatbhateni Supermarket,Grocery,Dharan,ATM Withdrawal,ATM,0
+TXN00337,CUST012,Nabin Lama,0251,5289.98,2026-08-30 12:40:35,Annapurna Gold House,Jewelry,Kathmandu,POS,Mobile App,0
+TXN00478,CUST018,Rajesh Chhetri,3115,2857.57,2026-09-30 14:27:54,Big Mart,Grocery,Kathmandu,Mobile Payment,Web Browser,0
+TXN00966,CUST034,Sarita KC,1773,3024.52,2026-09-25 10:28:09,Bajeko Sekuwa,Restaurant,Nepalgunj,Online,Mobile App,0
+TXN00692,CUST025,Pramod Poudel,7450,2617.53,2026-09-15 13:35:30,Daraz Nepal,Online Retail,Dharan,POS,Mobile App,0
+TXN00085,CUST003,Sabitri Karki,8502,1559.97,2026-09-26 07:39:33,Norvic Hospital,Healthcare,Birgunj,POS,Mobile App,0
+TXN00386,CUST014,Renuka Bista,4000,10523.28,2026-09-22 20:06:02,Salesberry,Grocery,Hetauda,POS,Web Browser,0
+TXN00457,CUST017,Sarmila Poudel,4837,935.88,2026-09-18 14:36:06,NTC Recharge,Utilities,Biratnagar,Mobile Payment,Mobile App,0
+TXN00267,CUST010,Rajesh Rai,3912,20000.0,2026-08-09 17:34:02,Nepal Chemist,Pharmacy,Pokhara,ATM Withdrawal,ATM,0
+TXN00323,CUST011,Bikash Chhetri,6246,592.83,2026-08-13 14:26:26,Home Decor Nepal,Home Goods,Bhaktapur,POS,Card Terminal,0
+TXN00609,CUST021,Ganesh Shrestha,0410,1248.56,2026-08-25 15:42:41,Nepal Electricity Authority,Utilities,Kathmandu,Mobile Payment,Card Terminal,0
+TXN00291,CUST010,Rajesh Rai,8903,9744.74,2026-09-29 15:23:49,Electronics Store,Electronics,Pokhara,Online,Card Terminal,0
+TXN00081,CUST003,Sabitri Karki,8502,1985.54,2026-08-23 16:41:47,Annapurna Gold House,Jewelry,Birgunj,Online,Mobile App,0
+TXN00934,CUST034,Sarita KC,1773,6588.97,2026-08-24 14:47:20,OR2K,Restaurant,Nepalgunj,POS,Mobile App,0
+TXN00795,CUST028,Kiran Basnet,6897,592.44,2026-08-26 10:43:47,Grande Hospital,Healthcare,Itahari,POS,ATM,0
+TXN00417,CUST015,Nabin Rai,8955,793.42,2026-09-26 13:57:56,Yeti Fashion,Clothing & Apparel,Kathmandu,Online,Mobile App,0
+TXN00946,CUST034,Sarita KC,1773,5153.65,2026-10-08 08:24:51,Daraz Nepal,Online Retail,Nepalgunj,POS,Mobile App,0
+TXN00779,CUST027,Ramesh Sharma,2858,3402.6,2026-09-15 13:42:17,Annapurna Gold House,Jewelry,Nepalgunj,POS,Web Browser,0
+TXN00879,CUST031,Bandana Lama,3522,7805.36,2026-10-03 17:19:50,Alpha Pharmacy,Pharmacy,Dharan,Mobile Payment,Mobile App,0
+TXN00217,CUST008,Ramesh Acharya,7905,2803.52,2026-08-21 02:22:35,Yeti Fashion,Clothing & Apparel,Butwal,Mobile Payment,POS Terminal,0
+TXN00752,CUST027,Ramesh Sharma,2858,4537.45,2026-08-09 18:55:36,Himalayan Java,Restaurant,Nepalgunj,Mobile Payment,Web Browser,0
+TXN00437,CUST016,Roshan Bhattarai,6951,1211.04,2026-10-02 14:13:09,Bhatbhateni Supermarket,Grocery,Dharan,Mobile Payment,Mobile App,0
+TXN00534,CUST019,Deepak Magar,1476,10678.48,2026-09-27 10:01:45,Himalayan Java,Restaurant,Lalitpur,POS,Web Browser,0
+TXN00441,CUST016,Roshan Bhattarai,6951,1837.12,2026-08-19 13:07:58,Bhatbhateni Supermarket,Grocery,Dharan,Mobile Payment,Mobile App,0
+TXN00517,CUST018,Rajesh Chhetri,0645,2035.97,2026-08-25 19:22:56,Annapurna Gold House,Jewelry,Lalitpur,Online,ATM,0
+TXN00282,CUST010,Rajesh Rai,8903,6022.69,2026-10-08 17:49:27,SastoDeal,Online Retail,Pokhara,International,Mobile App,0
+TXN00511,CUST018,Rajesh Chhetri,0645,2782.77,2026-09-07 10:46:55,OR2K,Restaurant,Kathmandu,Mobile Payment,ATM,0
+TXN00463,CUST017,Sarmila Poudel,4837,1331.31,2026-09-21 19:52:18,NTC Recharge,Utilities,Biratnagar,Online,POS Terminal,0
+TXN00309,CUST010,Rajesh Rai,8903,8445.39,2026-08-19 15:25:09,NTC Recharge,Utilities,Pokhara,POS,Mobile App,0
+TXN00535,CUST019,Deepak Magar,2165,65604.08,2026-08-09 00:07:17,Annapurna Gold House,Jewelry,Biratnagar,ATM Withdrawal,Card Terminal,1
+TXN00888,CUST032,Kabita Shrestha,6815,1266.3,2026-10-01 17:50:11,Nepal Chemist,Pharmacy,Birgunj,Online,POS Terminal,0
+TXN00722,CUST026,Renuka Adhikari,1124,9512.18,2026-09-25 15:14:49,Himalayan Java,Restaurant,Janakpur,POS,POS Terminal,0
+TXN00296,CUST010,Rajesh Rai,3912,9034.66,2026-08-20 16:35:09,Nepal Chemist,Pharmacy,Butwal,POS,Mobile App,1
+TXN00136,CUST005,Ashok Gurung,6561,900.76,2026-08-10 09:54:02,CG Digital,Electronics,Dharan,POS,POS Terminal,0
+TXN00425,CUST015,Nabin Rai,8955,714.93,2026-10-07 14:25:39,United Colors Outlet,Clothing & Apparel,Biratnagar,Online,Mobile App,0
+TXN00592,CUST020,Yubraj Karki,4332,6642.37,2026-08-10 18:15:23,Living Style,Home Goods,Biratnagar,Mobile Payment,ATM,0
+TXN00912,CUST033,Diwas Gurung,9201,5312.54,2026-08-25 13:16:36,Neoteric Solution,Electronics,Dharan,Mobile Payment,Card Terminal,0
+TXN00708,CUST025,Pramod Poudel,7450,10864.52,2026-09-15 16:05:43,SastoDeal,Online Retail,Dharan,Online,Mobile App,0
+TXN00110,CUST004,Milan Poudel,8056,6521.75,2026-09-14 18:26:38,Foodmandu,Online Retail,Bharatpur,POS,Mobile App,0
+TXN00159,CUST006,Bikash Basnet,4719,3096.48,2026-08-29 04:36:06,Daraz Nepal,Online Retail,Itahari,Mobile Payment,Web Browser,1
+TXN00860,CUST031,Bandana Lama,3522,10487.74,2026-08-16 16:33:20,Home Decor Nepal,Home Goods,Janakpur,Online,Mobile App,0
+TXN00429,CUST016,Roshan Bhattarai,6951,1471.05,2026-08-16 13:37:38,Kathmandu University Fees,Education,Dharan,Online,ATM,0
+TXN00303,CUST010,Rajesh Rai,3912,7816.76,2026-09-14 19:49:35,Nepal Electricity Authority,Utilities,Pokhara,POS,Mobile App,0
+TXN00087,CUST003,Sabitri Karki,3750,3239.75,2026-10-03 13:31:54,Sagarmatha Jewellers,Jewelry,Birgunj,POS,Mobile App,0
+TXN00332,CUST012,Nabin Lama,4342,4322.48,2026-08-13 11:29:05,Sagarmatha Jewellers,Jewelry,Kathmandu,Online,Mobile App,0
+TXN00162,CUST006,Bikash Basnet,8167,638.64,2026-09-20 21:01:20,QFX Cinemas,Entertainment,Butwal,POS,Web Browser,0
+TXN00836,CUST030,Kalpana Basnet,1323,969.72,2026-08-20 08:56:30,QFX Cinemas,Entertainment,Hetauda,Mobile Payment,ATM,0
+TXN00718,CUST026,Renuka Adhikari,0828,4341.8,2026-08-20 15:10:38,Foodmandu,Online Retail,Janakpur,POS,POS Terminal,0
+TXN00126,CUST004,Milan Poudel,8056,8754.63,2026-09-25 01:40:47,Pokhara Travels,Travel,Nepalgunj,Mobile Payment,Mobile App,0
+TXN00737,CUST026,Renuka Adhikari,2417,4973.71,2026-08-30 17:06:38,Himalayan Java,Restaurant,Janakpur,Online,ATM,0
+TXN00056,CUST002,Sanjay Chhetri,9798,8889.48,2026-09-08 09:41:12,NTC Recharge,Utilities,Dhangadhi,Mobile Payment,Mobile App,0
+TXN00782,CUST028,Kiran Basnet,6897,545.0,2026-09-09 16:45:54,Grande Hospital,Healthcare,Itahari,Mobile Payment,ATM,0
+TXN00127,CUST004,Milan Poudel,1713,6461.47,2026-09-16 11:27:20,NTC Recharge,Utilities,Nepalgunj,POS,Mobile App,0
+TXN00277,CUST010,Rajesh Rai,3912,5256.37,2026-09-25 09:10:25,Nepal Electricity Authority,Utilities,Pokhara,Mobile Payment,Mobile App,0
+TXN00133,CUST004,Milan Poudel,8056,26153.58,2026-09-28 00:31:22,Sagarmatha Jewellers,Jewelry,Bharatpur,Mobile Payment,Web Browser,1
+TXN00061,CUST002,Sanjay Chhetri,6594,6998.98,2026-09-17 13:19:37,NTC Recharge,Utilities,Dhangadhi,POS,POS Terminal,0
+TXN00430,CUST016,Roshan Bhattarai,6951,38709.95,2026-09-12 04:11:35,Neoteric Solution,Electronics,Lalitpur,ATM Withdrawal,Card Terminal,1
+TXN00932,CUST033,Diwas Gurung,7075,24071.83,2026-09-15 21:28:59,Pokhara Travels,Travel,Dharan,Mobile Payment,Card Terminal,0
+TXN00835,CUST030,Kalpana Basnet,9590,11694.08,2026-09-10 16:20:15,Yeti Airlines,Travel,Hetauda,Mobile Payment,ATM,0
+TXN00727,CUST026,Renuka Adhikari,2417,2898.02,2026-08-11 18:16:53,Foodmandu,Online Retail,Janakpur,Mobile Payment,POS Terminal,0
+TXN00705,CUST025,Pramod Poudel,7450,5161.2,2026-08-18 13:00:09,Daraz Nepal,Online Retail,Dharan,Online,Card Terminal,0
+TXN00901,CUST033,Diwas Gurung,6929,2000.0,2026-09-13 06:13:13,Living Style,Home Goods,Dharan,ATM Withdrawal,ATM,0
+TXN00842,CUST030,Kalpana Basnet,8282,1801.63,2026-08-29 07:49:44,Nepal Oil Corporation Pump,Fuel,Hetauda,Mobile Payment,ATM,0
+TXN00746,CUST027,Ramesh Sharma,2858,21209.76,2026-08-23 19:27:14,Pokhara Travels,Travel,Nepalgunj,POS,Web Browser,0
+TXN00681,CUST024,Naresh Gurung,6018,11628.41,2026-10-02 12:46:33,Home Decor Nepal,Home Goods,Butwal,POS,Card Terminal,0
+TXN00306,CUST010,Rajesh Rai,3912,8430.46,2026-08-19 13:30:11,NTC Recharge,Utilities,Pokhara,POS,Mobile App,0
+TXN00335,CUST012,Nabin Lama,4342,5630.56,2026-10-01 06:57:08,Bajeko Sekuwa,Restaurant,Kathmandu,Mobile Payment,Mobile App,0
+TXN00690,CUST025,Pramod Poudel,7450,7735.04,2026-09-12 12:38:50,Pokhara Travels,Travel,Dharan,Mobile Payment,Mobile App,0
+TXN00269,CUST010,Rajesh Rai,8903,5069.63,2026-09-15 13:11:31,NTC Recharge,Utilities,Pokhara,Mobile Payment,Mobile App,0
+TXN00878,CUST031,Bandana Lama,3522,11566.99,2026-09-01 11:01:10,Home Decor Nepal,Home Goods,Dharan,Mobile Payment,Mobile App,0
+TXN00407,CUST014,Renuka Bista,5314,12798.39,2026-08-09 10:39:57,Salesberry,Grocery,Hetauda,POS,Card Terminal,0
+TXN00316,CUST011,Bikash Chhetri,6246,665.86,2026-09-09 13:41:00,Alpha Pharmacy,Pharmacy,Dharan,Online,Card Terminal,0
+TXN00250,CUST009,Menuka Acharya,8022,1831.14,2026-10-03 12:30:42,Nepal Electricity Authority,Utilities,Hetauda,Online,ATM,0
+TXN00613,CUST021,Ganesh Shrestha,0410,627.17,2026-09-05 09:26:41,Yeti Airlines,Travel,Kathmandu,POS,Card Terminal,0
+TXN00778,CUST027,Ramesh Sharma,3898,7997.82,2026-09-28 19:32:47,Sagarmatha Jewellers,Jewelry,Nepalgunj,POS,Web Browser,0
+TXN00143,CUST005,Ashok Gurung,6561,893.96,2026-09-10 13:19:29,Buddha Air,Travel,Bharatpur,Mobile Payment,Card Terminal,0
+TXN00579,CUST020,Yubraj Karki,4332,1834.1,2026-08-17 21:44:38,Sagarmatha Jewellers,Jewelry,Biratnagar,Online,ATM,0
+TXN00082,CUST003,Sabitri Karki,3750,2315.44,2026-08-16 09:54:04,Norvic Hospital,Healthcare,Birgunj,Online,Card Terminal,0
+TXN00641,CUST022,Rajesh Basnet,6367,2182.35,2026-08-27 19:34:28,United Colors Outlet,Clothing & Apparel,Butwal,Online,Card Terminal,0
+TXN00255,CUST009,Menuka Acharya,8022,1635.08,2026-08-20 12:45:25,NTC Recharge,Utilities,Hetauda,Mobile Payment,ATM,0
+TXN00668,CUST023,Shanti Acharya,0536,3920.03,2026-09-17 15:19:07,Neoteric Solution,Electronics,Biratnagar,Mobile Payment,Mobile App,0
+TXN00385,CUST014,Renuka Bista,1646,99051.92,2026-09-27 21:41:31,Yeti Airlines,Travel,Lalitpur,ATM Withdrawal,Mobile App,1
+TXN00173,CUST007,Roshan Subedi,3920,2101.5,2026-10-06 11:11:17,NTC Recharge,Utilities,Kathmandu,Mobile Payment,Web Browser,0
+TXN00587,CUST020,Yubraj Karki,3696,2751.18,2026-09-09 19:01:04,Nepal Electricity Authority,Utilities,Biratnagar,Mobile Payment,ATM,0
+TXN00289,CUST010,Rajesh Rai,8903,10897.38,2026-08-29 17:46:02,Alpha Pharmacy,Pharmacy,Pokhara,Mobile Payment,Mobile App,0
+TXN00242,CUST009,Menuka Acharya,8022,1446.68,2026-09-05 15:58:50,Nepal Oil Corporation Pump,Fuel,Biratnagar,POS,ATM,0
+TXN00201,CUST007,Roshan Subedi,3920,3829.8,2026-09-17 14:22:57,Sagarmatha Jewellers,Jewelry,Kathmandu,POS,POS Terminal,0
+TXN00601,CUST020,Yubraj Karki,7894,2863.02,2026-09-27 23:28:40,United Colors Outlet,Clothing & Apparel,Biratnagar,Mobile Payment,ATM,0
+TXN00963,CUST034,Sarita KC,8313,1017.08,2026-08-12 19:30:29,Sajha Fuel Station,Fuel,Biratnagar,Mobile Payment,Mobile App,0
+TXN00351,CUST012,Nabin Lama,9669,7874.0,2026-10-08 19:19:59,Sagarmatha Jewellers,Jewelry,Kathmandu,Mobile Payment,Mobile App,0
+TXN00740,CUST026,Renuka Adhikari,0828,3598.23,2026-09-17 16:13:29,OR2K,Restaurant,Bharatpur,POS,POS Terminal,0
+TXN00078,CUST003,Sabitri Karki,8502,2542.32,2026-09-03 10:20:49,Sagarmatha Jewellers,Jewelry,Birgunj,Online,Card Terminal,0
+TXN00829,CUST030,Kalpana Basnet,9590,1732.04,2026-08-18 13:05:47,Yeti Airlines,Travel,Hetauda,Online,Web Browser,0
+TXN00635,CUST022,Rajesh Basnet,7606,1534.92,2026-08-14 20:52:41,Grande Hospital,Healthcare,Butwal,Online,Card Terminal,0
+TXN00008,CUST001,Roshan Rai,4352,6649.96,2026-09-10 17:06:51,Daraz Nepal,Online Retail,Pokhara,Online,ATM,0
+TXN00483,CUST018,Rajesh Chhetri,3115,2663.26,2026-09-20 08:57:56,Himalayan Java,Restaurant,Kathmandu,Online,Web Browser,0
+TXN00636,CUST022,Rajesh Basnet,6367,2107.02,2026-09-01 19:36:36,Daraz Nepal,Online Retail,Butwal,International,Web Browser,0
+TXN00077,CUST003,Sabitri Karki,3750,2965.82,2026-09-08 20:13:55,Norvic Hospital,Healthcare,Birgunj,Online,Card Terminal,0
+TXN00926,CUST033,Diwas Gurung,9201,6308.88,2026-09-19 16:20:49,Salesberry,Grocery,Dharan,POS,Card Terminal,0
+TXN00573,CUST020,Yubraj Karki,4332,2533.79,2026-08-09 18:25:52,Annapurna Gold House,Jewelry,Biratnagar,Mobile Payment,ATM,0
+TXN00627,CUST022,Rajesh Basnet,4986,1957.08,2026-09-18 14:09:52,United Colors Outlet,Clothing & Apparel,Butwal,POS,Card Terminal,0
+TXN00013,CUST001,Roshan Rai,9325,10244.25,2026-08-13 12:33:02,Foodmandu,Online Retail,Pokhara,Online,POS Terminal,0
+TXN00215,CUST008,Ramesh Acharya,7905,3795.36,2026-09-06 17:56:24,Himalayan Java,Restaurant,Butwal,Online,POS Terminal,0
+TXN00198,CUST007,Roshan Subedi,3920,773.88,2026-08-16 14:33:12,Home Decor Nepal,Home Goods,Kathmandu,Online,POS Terminal,0
+TXN00906,CUST033,Diwas Gurung,7075,4983.29,2026-08-14 08:12:54,Foodmandu,Online Retail,Dharan,Online,Card Terminal,0
+TXN00874,CUST031,Bandana Lama,3522,7432.22,2026-09-22 16:02:59,NTC Recharge,Utilities,Janakpur,POS,Mobile App,0
+TXN00232,CUST009,Menuka Acharya,8022,1795.94,2026-09-03 14:55:35,Kathmandu University Fees,Education,Pokhara,Online,ATM,0
+TXN00949,CUST034,Sarita KC,8313,31286.66,2026-09-15 22:56:59,Sagarmatha Jewellers,Jewelry,Nepalgunj,Mobile Payment,Web Browser,1
+TXN00238,CUST009,Menuka Acharya,8022,1921.31,2026-08-16 15:17:54,Kathmandu University Fees,Education,Hetauda,POS,ATM,0
+TXN00830,CUST030,Kalpana Basnet,8282,1773.7,2026-08-24 11:44:20,Nepal Oil Corporation Pump,Fuel,Hetauda,Online,ATM,0
+TXN00167,CUST006,Bikash Basnet,4719,762.23,2026-09-10 14:29:16,Himalayan Java,Restaurant,Butwal,POS,Web Browser,0
+TXN00237,CUST009,Menuka Acharya,8022,731.07,2026-09-21 12:53:23,British Council,Education,Pokhara,POS,ATM,0
+TXN00239,CUST009,Menuka Acharya,8022,1093.7,2026-08-17 14:37:37,Nepal Electricity Authority,Utilities,Pokhara,POS,ATM,0
+TXN00889,CUST032,Kabita Shrestha,6132,1647.08,2026-09-11 08:03:29,Nepal Chemist,Pharmacy,Birgunj,Online,POS Terminal,0
+TXN00181,CUST007,Roshan Subedi,2522,1943.42,2026-09-11 10:57:24,NTC Recharge,Utilities,Kathmandu,Mobile Payment,POS Terminal,0
+TXN00975,CUST035,Ashok KC,3705,8081.89,2026-08-28 14:20:47,Foodmandu,Online Retail,Biratnagar,POS,Mobile App,0
+TXN00747,CUST027,Ramesh Sharma,2858,5826.02,2026-08-25 19:39:50,Big Mart,Grocery,Lalitpur,Mobile Payment,Web Browser,0
+TXN00301,CUST010,Rajesh Rai,8903,1502.91,2026-08-25 17:42:27,NTC Recharge,Utilities,Pokhara,Online,Mobile App,0
+TXN00560,CUST020,Yubraj Karki,7894,512.9,2026-08-20 17:52:21,Foodmandu,Online Retail,Biratnagar,POS,ATM,0
+TXN00098,CUST003,Sabitri Karki,8502,3065.5,2026-09-27 16:25:20,Himalayan Java,Restaurant,Birgunj,Online,Mobile App,0
+TXN00513,CUST018,Rajesh Chhetri,0645,2503.34,2026-08-19 20:14:08,Annapurna Gold House,Jewelry,Lalitpur,POS,ATM,0
+TXN00632,CUST022,Rajesh Basnet,6367,1358.67,2026-08-25 22:30:18,NTC Recharge,Utilities,Butwal,POS,Card Terminal,0
+TXN00468,CUST017,Sarmila Poudel,4837,1271.72,2026-09-25 09:09:06,NTC Recharge,Utilities,Biratnagar,Online,ATM,0
+TXN00983,CUST035,Ashok KC,0474,9717.56,2026-08-18 17:51:16,Annapurna Gold House,Jewelry,Biratnagar,Online,Mobile App,0
+TXN00828,CUST030,Kalpana Basnet,1323,17721.52,2026-08-11 03:54:07,Foodmandu,Online Retail,Butwal,ATM Withdrawal,POS Terminal,1
+TXN00190,CUST007,Roshan Subedi,3920,1429.58,2026-09-07 17:50:48,Living Style,Home Goods,Kathmandu,POS,POS Terminal,0
+TXN00246,CUST009,Menuka Acharya,8022,1212.09,2026-08-28 15:53:26,Kathmandu University Fees,Education,Pokhara,Mobile Payment,ATM,0
+TXN00184,CUST007,Roshan Subedi,2522,9157.05,2026-08-11 13:26:25,Yeti Airlines,Travel,Kathmandu,Online,POS Terminal,0
+TXN00494,CUST018,Rajesh Chhetri,0645,2184.66,2026-08-11 11:51:30,Daraz Nepal,Online Retail,Lalitpur,International,Mobile App,0
+TXN00881,CUST032,Kabita Shrestha,6132,1580.97,2026-08-25 08:13:58,Neoteric Solution,Electronics,Birgunj,Mobile Payment,POS Terminal,0
+TXN00630,CUST022,Rajesh Basnet,7606,2747.77,2026-08-17 22:42:58,Annapurna Gold House,Jewelry,Butwal,Mobile Payment,Mobile App,0
+TXN00875,CUST031,Bandana Lama,3522,9903.18,2026-09-18 15:44:06,Living Style,Home Goods,Dharan,Mobile Payment,Mobile App,0
+TXN00599,CUST020,Yubraj Karki,7894,3893.36,2026-10-05 07:08:23,Yeti Fashion,Clothing & Apparel,Biratnagar,Mobile Payment,ATM,0
+TXN00655,CUST022,Rajesh Basnet,7606,2359.91,2026-08-16 15:34:54,Norvic Hospital,Healthcare,Butwal,POS,Card Terminal,0
+TXN00186,CUST007,Roshan Subedi,2522,1736.89,2026-08-09 11:43:57,Living Style,Home Goods,Kathmandu,Online,POS Terminal,0
+TXN00302,CUST010,Rajesh Rai,8903,4147.49,2026-08-10 11:22:57,NTC Recharge,Utilities,Pokhara,POS,Mobile App,0
+TXN00553,CUST019,Deepak Magar,1476,10314.78,2026-09-24 09:55:38,Home Decor Nepal,Home Goods,Dharan,Mobile Payment,Web Browser,0
+TXN00904,CUST033,Diwas Gurung,7075,6362.57,2026-09-27 18:43:58,Foodmandu,Online Retail,Dharan,Mobile Payment,Card Terminal,0
+TXN00435,CUST016,Roshan Bhattarai,6951,1343.87,2026-09-27 06:48:06,Salesberry,Grocery,Dharan,POS,Mobile App,0
+TXN00859,CUST031,Bandana Lama,3522,8864.49,2026-09-18 13:19:32,NTC Recharge,Utilities,Dharan,Mobile Payment,Mobile App,0
+TXN00873,CUST031,Bandana Lama,3522,8000.97,2026-09-16 08:41:51,Nepal Chemist,Pharmacy,Janakpur,POS,Mobile App,0
+TXN00221,CUST009,Menuka Acharya,8022,826.85,2026-08-20 19:46:12,Nepal Oil Corporation Pump,Fuel,Hetauda,Online,Web Browser,0
+TXN00890,CUST032,Kabita Shrestha,6815,1344.0,2026-09-11 15:21:43,Nepal Chemist,Pharmacy,Birgunj,Online,POS Terminal,0
+TXN00031,CUST002,Sanjay Chhetri,6594,7940.44,2026-08-30 16:18:44,Nepal Electricity Authority,Utilities,Birgunj,Mobile Payment,POS Terminal,0
+TXN00549,CUST019,Deepak Magar,1476,6787.77,2026-08-11 22:15:12,Living Style,Home Goods,Dharan,Online,Web Browser,0
+TXN00900,CUST033,Diwas Gurung,7075,4011.12,2026-10-07 12:09:39,Neoteric Solution,Electronics,Dharan,Mobile Payment,Card Terminal,0
+TXN00033,CUST002,Sanjay Chhetri,9798,4734.23,2026-09-26 16:50:08,Bajeko Sekuwa,Restaurant,Birgunj,Mobile Payment,Mobile App,0
+TXN00896,CUST033,Diwas Gurung,9201,2039.42,2026-09-21 22:17:29,Living Style,Home Goods,Dharan,Mobile Payment,Web Browser,0
+TXN00952,CUST034,Sarita KC,8313,6956.9,2026-08-15 08:57:34,Himalayan Java,Restaurant,Nepalgunj,Mobile Payment,Mobile App,0
+TXN00083,CUST003,Sabitri Karki,3750,1621.86,2026-10-08 19:13:32,Sagarmatha Jewellers,Jewelry,Birgunj,Online,Mobile App,0
+TXN00467,CUST017,Sarmila Poudel,3886,1363.4,2026-09-05 18:42:53,Norvic Hospital,Healthcare,Biratnagar,Online,Mobile App,0
+TXN00349,CUST012,Nabin Lama,0251,4213.9,2026-10-01 09:23:50,Bajeko Sekuwa,Restaurant,Kathmandu,POS,Web Browser,0
+TXN00848,CUST030,Kalpana Basnet,9590,933.54,2026-08-23 15:53:36,Pokhara Travels,Travel,Hetauda,Online,ATM,0
+TXN00434,CUST016,Roshan Bhattarai,6951,2456.9,2026-09-28 11:03:17,SastoDeal,Online Retail,Dharan,International,Web Browser,0
+TXN00624,CUST022,Rajesh Basnet,6367,1167.47,2026-08-10 10:36:49,Norvic Hospital,Healthcare,Butwal,Online,Card Terminal,0
+TXN00124,CUST004,Milan Poudel,8056,5000.0,2026-10-08 14:00:44,NTC Recharge,Utilities,Nepalgunj,ATM Withdrawal,ATM,0
+TXN00622,CUST022,Rajesh Basnet,6367,1155.67,2026-09-28 11:57:28,United Colors Outlet,Clothing & Apparel,Butwal,POS,Card Terminal,0
+TXN00677,CUST024,Naresh Gurung,6018,10000.0,2026-10-05 13:40:52,British Council,Education,Butwal,ATM Withdrawal,ATM,0
+TXN00593,CUST020,Yubraj Karki,7894,3138.12,2026-08-18 07:53:53,Daraz Nepal,Online Retail,Biratnagar,POS,ATM,0
+TXN00915,CUST033,Diwas Gurung,6929,6082.73,2026-09-13 15:30:39,Foodmandu,Online Retail,Dharan,Online,Card Terminal,0
+TXN00744,CUST026,Renuka Adhikari,2417,36989.88,2026-10-02 22:53:51,United Colors Outlet,Clothing & Apparel,Hetauda,Online,Mobile App,1
+TXN00941,CUST034,Sarita KC,1773,5634.01,2026-10-07 17:34:38,Kathmandu University Fees,Education,Biratnagar,POS,Mobile App,0
+TXN00547,CUST019,Deepak Magar,1476,9392.33,2026-09-11 19:54:26,SastoDeal,Online Retail,Lalitpur,International,Web Browser,0
+TXN00994,CUST035,Ashok KC,3705,18138.07,2026-09-02 09:23:54,Foodmandu,Online Retail,Janakpur,POS,Mobile App,0
+TXN00813,CUST029,Suresh Khadka,9726,1178.06,2026-08-30 13:01:10,NTC Recharge,Utilities,Pokhara,Mobile Payment,Web Browser,0
+TXN00152,CUST005,Ashok Gurung,6561,767.49,2026-09-24 06:10:06,Electronics Store,Electronics,Bharatpur,Online,ATM,0
+TXN00383,CUST014,Renuka Bista,4000,15665.28,2026-08-12 10:07:44,QFX Cinemas,Entertainment,Dhangadhi,Mobile Payment,Mobile App,1
+TXN00754,CUST027,Ramesh Sharma,3898,6763.1,2026-09-10 12:17:23,Bajeko Sekuwa,Restaurant,Nepalgunj,Mobile Payment,Web Browser,0
+TXN00616,CUST021,Ganesh Shrestha,9577,15744.47,2026-08-21 03:00:42,Neoteric Solution,Electronics,Dhangadhi,Online,POS Terminal,1
+TXN00084,CUST003,Sabitri Karki,3750,1480.72,2026-10-07 16:33:46,Sagarmatha Jewellers,Jewelry,Birgunj,Online,Mobile App,0
+TXN00568,CUST020,Yubraj Karki,3696,1306.78,2026-09-13 17:13:19,Daraz Nepal,Online Retail,Biratnagar,POS,ATM,0
+TXN00667,CUST023,Shanti Acharya,0536,1083.89,2026-10-05 19:42:47,CG Digital,Electronics,Biratnagar,POS,Mobile App,0
+TXN00388,CUST014,Renuka Bista,5314,5617.85,2026-09-04 20:14:00,Norvic Hospital,Healthcare,Hetauda,Online,Web Browser,0
+TXN00370,CUST013,Kamala Rai,8742,2661.8,2026-09-02 16:23:02,OR2K,Restaurant,Biratnagar,Online,POS Terminal,0
+TXN00802,CUST028,Kiran Basnet,6897,985.61,2026-10-05 10:17:54,Norvic Hospital,Healthcare,Birgunj,Online,ATM,0
+TXN00360,CUST013,Kamala Rai,8742,3246.06,2026-08-19 15:27:36,British Council,Education,Pokhara,Mobile Payment,POS Terminal,0
+TXN00064,CUST003,Sabitri Karki,8502,1284.74,2026-09-05 19:28:33,Norvic Hospital,Healthcare,Birgunj,Online,Mobile App,0
+TXN00784,CUST028,Kiran Basnet,6897,970.3,2026-09-24 19:06:42,Buddha Air,Travel,Birgunj,POS,ATM,0
+TXN00097,CUST003,Sabitri Karki,3750,2747.32,2026-08-18 14:55:21,Grande Hospital,Healthcare,Birgunj,Mobile Payment,Mobile App,0
+TXN00759,CUST027,Ramesh Sharma,3898,11059.67,2026-08-21 08:54:00,Salesberry,Grocery,Lalitpur,POS,Web Browser,0
+TXN00278,CUST010,Rajesh Rai,8903,7246.18,2026-10-02 16:16:39,CG Digital,Electronics,Pokhara,Online,Mobile App,0
+TXN00074,CUST003,Sabitri Karki,3750,4240.2,2026-09-12 18:26:09,Foodmandu,Online Retail,Dhangadhi,Mobile Payment,Mobile App,1
+TXN00135,CUST005,Ashok Gurung,1899,5000.0,2026-09-28 17:16:49,Yeti Airlines,Travel,Bharatpur,ATM Withdrawal,ATM,0
+TXN00393,CUST014,Renuka Bista,1646,10041.1,2026-08-09 20:43:55,Grande Hospital,Healthcare,Dhangadhi,Online,Web Browser,0
+TXN00505,CUST018,Rajesh Chhetri,3115,3270.22,2026-09-08 18:22:28,Sagarmatha Jewellers,Jewelry,Lalitpur,POS,ATM,0
+TXN00910,CUST033,Diwas Gurung,6929,3669.7,2026-09-11 07:50:07,Home Decor Nepal,Home Goods,Dharan,Mobile Payment,POS Terminal,0
+TXN00931,CUST033,Diwas Gurung,7075,3723.9,2026-09-08 22:46:37,Electronics Store,Electronics,Dharan,POS,Card Terminal,0
+TXN00872,CUST031,Bandana Lama,3522,6283.5,2026-09-16 12:49:41,Home Decor Nepal,Home Goods,Janakpur,Mobile Payment,Mobile App,0
+TXN00095,CUST003,Sabitri Karki,8502,2047.16,2026-09-30 19:17:19,Norvic Hospital,Healthcare,Birgunj,POS,Mobile App,0
+TXN00935,CUST034,Sarita KC,1773,9465.51,2026-09-26 20:43:45,British Council,Education,Biratnagar,POS,Mobile App,0
+TXN00032,CUST002,Sanjay Chhetri,9798,6736.62,2026-10-03 11:51:43,Fun World,Entertainment,Dhangadhi,POS,ATM,0
+TXN00304,CUST010,Rajesh Rai,3912,4558.61,2026-08-13 14:19:00,Alpha Pharmacy,Pharmacy,Itahari,POS,POS Terminal,0
+TXN00717,CUST026,Renuka Adhikari,1124,4700.96,2026-08-23 20:00:28,OR2K,Restaurant,Janakpur,Online,POS Terminal,0
+TXN00375,CUST013,Kamala Rai,4708,5588.62,2026-10-08 09:47:07,British Council,Education,Pokhara,Online,POS Terminal,0
+TXN00684,CUST024,Naresh Gurung,6018,2687.85,2026-10-07 15:52:02,QFX Cinemas,Entertainment,Butwal,Online,Card Terminal,0
+TXN00493,CUST018,Rajesh Chhetri,0645,2104.94,2026-09-06 20:21:29,Sagarmatha Jewellers,Jewelry,Lalitpur,Online,ATM,0
+TXN00771,CUST027,Ramesh Sharma,3898,20000.0,2026-09-18 16:32:59,Salesberry,Grocery,Nepalgunj,ATM Withdrawal,ATM,0
+TXN00675,CUST024,Naresh Gurung,6018,1058.99,2026-09-24 12:02:34,QFX Cinemas,Entertainment,Kathmandu,Mobile Payment,Card Terminal,0
+TXN00310,CUST011,Bikash Chhetri,6246,1143.87,2026-08-20 16:44:08,Home Decor Nepal,Home Goods,Dharan,POS,Card Terminal,0
+TXN00254,CUST009,Menuka Acharya,8022,1290.52,2026-08-26 16:25:48,British Council,Education,Hetauda,Online,ATM,0
+TXN00476,CUST018,Rajesh Chhetri,3115,3841.92,2026-09-09 14:12:16,Bhatbhateni Supermarket,Grocery,Kathmandu,Online,Card Terminal,0
+TXN00939,CUST034,Sarita KC,1773,360.26,2026-09-02 23:18:00,British Council,Education,Dhangadhi,Online,Web Browser,1
+TXN00709,CUST025,Pramod Poudel,7450,7608.72,2026-10-08 14:09:54,Foodmandu,Online Retail,Dharan,POS,Mobile App,0
+TXN00938,CUST034,Sarita KC,8313,4213.34,2026-09-29 12:41:21,Foodmandu,Online Retail,Biratnagar,Mobile Payment,ATM,0
+TXN00272,CUST010,Rajesh Rai,3912,40936.92,2026-08-17 16:16:30,CG Digital,Electronics,Pokhara,Online,Mobile App,0
+TXN00427,CUST015,Nabin Rai,6267,1271.44,2026-08-11 19:42:23,Yeti Fashion,Clothing & Apparel,Biratnagar,Mobile Payment,Mobile App,0
+TXN00689,CUST025,Pramod Poudel,7450,5178.83,2026-08-17 12:04:07,SastoDeal,Online Retail,Dharan,Online,Mobile App,0
+TXN00736,CUST026,Renuka Adhikari,1124,8246.84,2026-09-21 12:25:06,Foodmandu,Online Retail,Janakpur,POS,POS Terminal,0
+TXN00564,CUST020,Yubraj Karki,4332,2887.41,2026-09-04 19:24:44,Sagarmatha Jewellers,Jewelry,Biratnagar,POS,ATM,0
+TXN00410,CUST014,Renuka Bista,5314,5470.07,2026-08-25 20:46:26,Norvic Hospital,Healthcare,Dhangadhi,POS,Web Browser,0
+TXN00765,CUST027,Ramesh Sharma,2858,9403.95,2026-09-19 10:12:02,Annapurna Gold House,Jewelry,Nepalgunj,Mobile Payment,Web Browser,0
+TXN00108,CUST003,Sabitri Karki,3750,3532.45,2026-08-27 16:55:31,Grande Hospital,Healthcare,Birgunj,POS,Mobile App,0
+TXN00919,CUST033,Diwas Gurung,6929,21852.48,2026-08-18 19:47:11,Yeti Airlines,Travel,Dharan,Online,Mobile App,1
+TXN00352,CUST012,Nabin Lama,4342,23832.34,2026-09-18 00:12:12,Daraz Nepal,Online Retail,Janakpur,Mobile Payment,ATM,1
+TXN00406,CUST014,Renuka Bista,5314,2000.0,2026-09-30 18:07:54,SastoDeal,Online Retail,Hetauda,ATM Withdrawal,ATM,0
+TXN00222,CUST009,Menuka Acharya,8022,1705.43,2026-09-28 12:37:54,Kathmandu University Fees,Education,Pokhara,Mobile Payment,ATM,0
+TXN00002,CUST001,Roshan Rai,4352,32686.21,2026-09-02 16:27:36,Neoteric Solution,Electronics,Pokhara,Online,ATM,0
+TXN00588,CUST020,Yubraj Karki,4332,2583.22,2026-10-06 18:00:16,NTC Recharge,Utilities,Biratnagar,Mobile Payment,ATM,0
+TXN00368,CUST013,Kamala Rai,8742,4838.5,2026-10-03 08:08:41,Yeti Fashion,Clothing & Apparel,Pokhara,Mobile Payment,POS Terminal,0
+TXN00923,CUST033,Diwas Gurung,9201,11561.33,2026-08-21 05:26:38,United Colors Outlet,Clothing & Apparel,Dhangadhi,Online,Card Terminal,1
+TXN00096,CUST003,Sabitri Karki,3750,3227.2,2026-08-23 13:40:31,Sagarmatha Jewellers,Jewelry,Birgunj,Mobile Payment,Mobile App,0
+TXN00827,CUST030,Kalpana Basnet,8282,1457.81,2026-09-04 14:51:12,Pokhara Travels,Travel,Hetauda,POS,ATM,0
+TXN00382,CUST014,Renuka Bista,1646,6522.2,2026-10-06 21:01:39,Bhatbhateni Supermarket,Grocery,Birgunj,Mobile Payment,ATM,1
+TXN00495,CUST018,Rajesh Chhetri,0803,12777.07,2026-09-12 14:06:29,British Council,Education,Lalitpur,Online,ATM,0
+TXN00763,CUST027,Ramesh Sharma,2858,9020.17,2026-09-23 08:36:47,Bajeko Sekuwa,Restaurant,Nepalgunj,POS,Web Browser,0
+TXN00959,CUST034,Sarita KC,1773,6647.96,2026-08-16 17:07:07,Himalayan Java,Restaurant,Nepalgunj,POS,Mobile App,0
+TXN00964,CUST034,Sarita KC,1773,5062.02,2026-10-05 06:48:26,Nepal Oil Corporation Pump,Fuel,Biratnagar,Online,Mobile App,0
+TXN00063,CUST003,Sabitri Karki,8502,1960.79,2026-08-22 11:38:23,Grande Hospital,Healthcare,Birgunj,POS,Mobile App,0
+TXN00519,CUST018,Rajesh Chhetri,0645,2321.56,2026-09-23 16:53:49,Annapurna Gold House,Jewelry,Lalitpur,POS,ATM,0
+TXN00974,CUST035,Ashok KC,3705,10486.37,2026-09-16 14:52:43,SastoDeal,Online Retail,Janakpur,Online,POS Terminal,0
+TXN00341,CUST012,Nabin Lama,0251,3032.06,2026-09-08 15:46:44,Sagarmatha Jewellers,Jewelry,Kathmandu,Online,Mobile App,0
+TXN00645,CUST022,Rajesh Basnet,6367,1067.11,2026-10-01 11:34:07,Grande Hospital,Healthcare,Butwal,Online,Card Terminal,0
+TXN00170,CUST007,Roshan Subedi,2522,1818.1,2026-09-30 12:02:27,Nepal Electricity Authority,Utilities,Kathmandu,POS,POS Terminal,0
+TXN00761,CUST027,Ramesh Sharma,2858,5185.72,2026-08-22 18:22:34,Himalayan Java,Restaurant,Nepalgunj,Online,Web Browser,0
+TXN00236,CUST009,Menuka Acharya,8022,676.17,2026-09-02 15:36:23,Kathmandu University Fees,Education,Hetauda,Online,ATM,0
+TXN00597,CUST020,Yubraj Karki,7894,2800.96,2026-09-17 11:11:40,Yeti Fashion,Clothing & Apparel,Biratnagar,Online,ATM,0
+TXN00776,CUST027,Ramesh Sharma,2858,5882.87,2026-10-02 02:15:13,Salesberry,Grocery,Nepalgunj,Online,Web Browser,0
+TXN00080,CUST003,Sabitri Karki,8502,3094.14,2026-09-20 13:09:12,Grande Hospital,Healthcare,Birgunj,POS,Mobile App,0
+TXN00606,CUST021,Ganesh Shrestha,0410,1563.89,2026-08-11 15:12:00,Nepal Electricity Authority,Utilities,Kathmandu,Online,Card Terminal,0
+TXN00317,CUST011,Bikash Chhetri,6246,825.81,2026-09-06 09:45:06,Home Decor Nepal,Home Goods,Dharan,Online,ATM,1
+TXN00558,CUST019,Deepak Magar,1476,9461.2,2026-08-19 16:04:21,Bajeko Sekuwa,Restaurant,Dharan,POS,Web Browser,0
+TXN00414,CUST015,Nabin Rai,4161,791.6,2026-09-15 19:23:11,Bhatbhateni Supermarket,Grocery,Kathmandu,Mobile Payment,Mobile App,0
+TXN00378,CUST013,Kamala Rai,8742,4490.68,2026-09-19 16:30:47,SastoDeal,Online Retail,Biratnagar,International,Mobile App,0
+TXN00734,CUST026,Renuka Adhikari,2417,5404.19,2026-08-12 05:13:01,Bajeko Sekuwa,Restaurant,Janakpur,Mobile Payment,Web Browser,1
+TXN00371,CUST013,Kamala Rai,4708,2664.9,2026-09-09 16:33:05,Himalayan Java,Restaurant,Biratnagar,Online,POS Terminal,0
+TXN00917,CUST033,Diwas Gurung,7075,2536.85,2026-08-20 08:46:50,Salesberry,Grocery,Dharan,POS,Card Terminal,0
+TXN00448,CUST016,Roshan Bhattarai,6951,1440.35,2026-10-01 08:14:53,Big Mart,Grocery,Dharan,POS,Web Browser,0
+TXN00791,CUST028,Kiran Basnet,6897,2703.87,2026-09-06 00:19:25,Foodmandu,Online Retail,Itahari,Mobile Payment,Mobile App,1
+TXN00993,CUST035,Ashok KC,0474,7359.81,2026-09-03 10:03:43,Sagarmatha Jewellers,Jewelry,Biratnagar,Online,Mobile App,0
+TXN00893,CUST032,Kabita Shrestha,6132,2000.0,2026-09-06 16:46:05,Fun World,Entertainment,Birgunj,ATM Withdrawal,ATM,0
+TXN00411,CUST015,Nabin Rai,6267,737.85,2026-08-22 14:37:01,Salesberry,Grocery,Pokhara,Mobile Payment,Mobile App,0
+TXN00293,CUST010,Rajesh Rai,8903,7664.68,2026-08-23 17:08:16,Nepal Chemist,Pharmacy,Pokhara,POS,Mobile App,0
+TXN00079,CUST003,Sabitri Karki,8502,2360.6,2026-10-02 15:51:46,Himalayan Java,Restaurant,Birgunj,Online,Mobile App,0
+TXN00034,CUST002,Sanjay Chhetri,9798,18600.49,2026-09-05 08:26:49,Home Decor Nepal,Home Goods,Birgunj,Online,POS Terminal,0
+TXN00192,CUST007,Roshan Subedi,3920,2187.32,2026-08-25 18:56:22,Living Style,Home Goods,Kathmandu,Online,POS Terminal,0
+TXN00091,CUST003,Sabitri Karki,8502,15246.83,2026-08-19 04:28:31,SastoDeal,Online Retail,Dhangadhi,ATM Withdrawal,POS Terminal,1
+TXN00817,CUST029,Suresh Khadka,9726,562.0,2026-08-23 13:56:26,NTC Recharge,Utilities,Birgunj,POS,Card Terminal,0
+TXN00125,CUST004,Milan Poudel,8056,12290.78,2026-10-02 10:20:23,Nepal Electricity Authority,Utilities,Nepalgunj,POS,Mobile App,0
+TXN00600,CUST020,Yubraj Karki,7894,2729.04,2026-08-28 07:52:18,NTC Recharge,Utilities,Janakpur,POS,ATM,0
+TXN00650,CUST022,Rajesh Basnet,6367,1153.76,2026-08-24 13:29:11,NTC Recharge,Utilities,Butwal,POS,Card Terminal,0
+TXN00868,CUST031,Bandana Lama,3522,3421.37,2026-09-21 09:38:12,Alpha Pharmacy,Pharmacy,Dharan,POS,Mobile App,0
+TXN00774,CUST027,Ramesh Sharma,2858,3581.12,2026-10-02 13:21:38,OR2K,Restaurant,Nepalgunj,Mobile Payment,Web Browser,0
+TXN00673,CUST023,Shanti Acharya,2531,1882.63,2026-09-28 08:28:48,Norvic Hospital,Healthcare,Biratnagar,Online,Mobile App,0
+TXN00012,CUST001,Roshan Rai,9325,9104.65,2026-08-09 12:13:21,QFX Cinemas,Entertainment,Pokhara,POS,ATM,0
+TXN00753,CUST027,Ramesh Sharma,2858,20000.0,2026-09-22 07:07:59,Himalayan Java,Restaurant,Nepalgunj,ATM Withdrawal,ATM,0
+TXN00261,CUST010,Rajesh Rai,3912,4922.59,2026-08-18 15:32:16,Nepal Electricity Authority,Utilities,Pokhara,Mobile Payment,Mobile App,0
+TXN00442,CUST016,Roshan Bhattarai,6951,1694.68,2026-09-06 07:36:04,Yeti Fashion,Clothing & Apparel,Dharan,Mobile Payment,Card Terminal,0
+TXN00580,CUST020,Yubraj Karki,7894,2982.47,2026-10-05 13:23:33,SastoDeal,Online Retail,Biratnagar,Online,ATM,0
+TXN00342,CUST012,Nabin Lama,4342,5958.63,2026-08-10 10:08:39,Himalayan Java,Restaurant,Kathmandu,Online,Mobile App,0
+TXN00413,CUST015,Nabin Rai,6267,235.22,2026-08-19 13:43:05,Yeti Fashion,Clothing & Apparel,Kathmandu,Online,Mobile App,0
+TXN00683,CUST024,Naresh Gurung,6018,1905.36,2026-09-26 20:08:30,QFX Cinemas,Entertainment,Butwal,Mobile Payment,Card Terminal,0
+TXN00769,CUST027,Ramesh Sharma,2858,6352.56,2026-08-12 11:16:58,Bhatbhateni Supermarket,Grocery,Nepalgunj,Mobile Payment,Web Browser,0
+TXN00773,CUST027,Ramesh Sharma,3898,7183.95,2026-08-21 11:54:25,Bhatbhateni Supermarket,Grocery,Nepalgunj,Online,Web Browser,0
+TXN00800,CUST028,Kiran Basnet,6897,602.34,2026-10-05 15:22:57,Norvic Hospital,Healthcare,Birgunj,Mobile Payment,ATM,0
+TXN00943,CUST034,Sarita KC,1773,7045.63,2026-10-07 17:28:55,British Council,Education,Biratnagar,POS,ATM,0
+TXN00725,CUST026,Renuka Adhikari,1124,3847.33,2026-09-03 19:25:12,Bajeko Sekuwa,Restaurant,Janakpur,Online,POS Terminal,0
+TXN00251,CUST009,Menuka Acharya,8022,865.1,2026-09-24 22:51:30,NTC Recharge,Utilities,Hetauda,POS,ATM,0
+TXN00099,CUST003,Sabitri Karki,8502,874.63,2026-09-26 16:37:34,OR2K,Restaurant,Birgunj,Mobile Payment,Mobile App,0
+TXN00929,CUST033,Diwas Gurung,9201,2939.9,2026-09-16 20:41:51,SastoDeal,Online Retail,Dharan,International,Web Browser,0
+TXN00610,CUST021,Ganesh Shrestha,0410,781.03,2026-10-08 19:07:49,Buddha Air,Travel,Kathmandu,Online,Card Terminal,0
+TXN00953,CUST034,Sarita KC,8313,5535.64,2026-09-08 14:31:47,Nepal Oil Corporation Pump,Fuel,Biratnagar,Mobile Payment,Mobile App,0
+TXN00979,CUST035,Ashok KC,0474,5917.85,2026-08-15 10:16:09,Sajha Fuel Station,Fuel,Janakpur,Online,Mobile App,0
+TXN00591,CUST020,Yubraj Karki,4332,2268.18,2026-08-16 09:40:51,Sagarmatha Jewellers,Jewelry,Biratnagar,POS,Card Terminal,0
+TXN00176,CUST007,Roshan Subedi,1527,1093.27,2026-08-17 11:03:32,NTC Recharge,Utilities,Kathmandu,Mobile Payment,POS Terminal,0
+TXN00363,CUST013,Kamala Rai,8742,4154.75,2026-08-30 16:36:28,United Colors Outlet,Clothing & Apparel,Pokhara,Mobile Payment,POS Terminal,0
+TXN00930,CUST033,Diwas Gurung,9201,4029.69,2026-09-03 12:35:47,SastoDeal,Online Retail,Dharan,International,Mobile App,0
+TXN00218,CUST008,Ramesh Acharya,8318,6061.83,2026-09-21 22:48:50,Yeti Fashion,Clothing & Apparel,Hetauda,Online,Card Terminal,0
+TXN00402,CUST014,Renuka Bista,4000,12854.89,2026-09-22 15:21:39,Big Mart,Grocery,Biratnagar,POS,Web Browser,0
+TXN00438,CUST016,Roshan Bhattarai,6951,1687.77,2026-09-19 22:44:23,Big Mart,Grocery,Dharan,Mobile Payment,Mobile App,0
+TXN00845,CUST030,Kalpana Basnet,9590,2175.14,2026-09-20 12:58:44,Sajha Fuel Station,Fuel,Hetauda,Mobile Payment,ATM,0
+TXN00618,CUST021,Ganesh Shrestha,0410,1864.8,2026-08-14 22:21:51,Yeti Airlines,Travel,Kathmandu,Mobile Payment,Card Terminal,0
+TXN00850,CUST030,Kalpana Basnet,8282,1102.3,2026-08-24 18:30:32,Sajha Fuel Station,Fuel,Hetauda,Online,ATM,0
+TXN00909,CUST033,Diwas Gurung,7075,3272.76,2026-08-24 07:49:38,Living Style,Home Goods,Dharan,Mobile Payment,POS Terminal,0
+TXN00960,CUST034,Sarita KC,1773,4729.39,2026-08-14 10:32:11,Nepal Oil Corporation Pump,Fuel,Nepalgunj,Online,Mobile App,0
+TXN00357,CUST013,Kamala Rai,4708,4163.33,2026-08-11 10:42:21,OR2K,Restaurant,Pokhara,Mobile Payment,POS Terminal,0
+TXN00607,CUST021,Ganesh Shrestha,0410,419.53,2026-09-19 12:41:37,Neoteric Solution,Electronics,Janakpur,Online,Mobile App,1
+TXN00345,CUST012,Nabin Lama,9669,5539.69,2026-08-16 11:11:12,Sagarmatha Jewellers,Jewelry,Kathmandu,Mobile Payment,Mobile App,0
+TXN00356,CUST013,Kamala Rai,8742,3742.8,2026-10-02 18:29:19,British Council,Education,Pokhara,POS,POS Terminal,0
+TXN00019,CUST001,Roshan Rai,4352,10267.73,2026-09-03 17:46:38,Nepal Oil Corporation Pump,Fuel,Pokhara,Mobile Payment,POS Terminal,0
+TXN00199,CUST007,Roshan Subedi,1527,1447.05,2026-09-17 14:15:00,Home Decor Nepal,Home Goods,Kathmandu,POS,POS Terminal,0
+TXN00995,CUST035,Ashok KC,3705,153890.24,2026-08-12 02:28:45,Sagarmatha Jewellers,Jewelry,Bharatpur,ATM Withdrawal,ATM,1
+TXN00241,CUST009,Menuka Acharya,8022,1130.77,2026-09-10 15:10:11,Nepal Electricity Authority,Utilities,Pokhara,Online,ATM,0
+TXN00640,CUST022,Rajesh Basnet,7606,807.7,2026-10-03 11:07:32,Yeti Fashion,Clothing & Apparel,Butwal,Mobile Payment,Card Terminal,0
+TXN00103,CUST003,Sabitri Karki,8502,1997.67,2026-09-10 19:23:25,Sagarmatha Jewellers,Jewelry,Birgunj,POS,Mobile App,0
+TXN00876,CUST031,Bandana Lama,3522,7901.94,2026-08-21 13:01:28,Alpha Pharmacy,Pharmacy,Dharan,POS,Web Browser,0
+TXN00594,CUST020,Yubraj Karki,4332,2877.49,2026-08-30 09:13:59,Nepal Electricity Authority,Utilities,Biratnagar,Mobile Payment,ATM,0
+TXN00010,CUST001,Roshan Rai,9325,6394.53,2026-09-20 15:16:46,SastoDeal,Online Retail,Pokhara,POS,ATM,0
+TXN00694,CUST025,Pramod Poudel,7450,7663.32,2026-10-02 12:42:37,Foodmandu,Online Retail,Dharan,Mobile Payment,Mobile App,0
+TXN00688,CUST024,Naresh Gurung,6018,1910.7,2026-08-19 09:00:55,Living Style,Home Goods,Kathmandu,Mobile Payment,Card Terminal,0
+TXN00006,CUST001,Roshan Rai,9325,7775.5,2026-09-01 15:03:22,Fun World,Entertainment,Pokhara,Mobile Payment,ATM,0
+TXN00320,CUST011,Bikash Chhetri,6246,1197.07,2026-08-23 09:24:33,Alpha Pharmacy,Pharmacy,Dharan,Mobile Payment,Card Terminal,0
+TXN00651,CUST022,Rajesh Basnet,4986,1685.95,2026-08-20 13:20:54,United Colors Outlet,Clothing & Apparel,Butwal,POS,Card Terminal,0
+TXN00913,CUST033,Diwas Gurung,7075,3036.21,2026-09-20 10:19:45,Electronics Store,Electronics,Dharan,Mobile Payment,Card Terminal,0
+TXN00809,CUST029,Suresh Khadka,8543,1082.92,2026-09-30 09:14:40,British Council,Education,Pokhara,Mobile Payment,Card Terminal,0
+TXN00604,CUST020,Yubraj Karki,3696,3234.84,2026-09-11 13:48:09,Foodmandu,Online Retail,Biratnagar,Mobile Payment,ATM,0
+TXN00533,CUST019,Deepak Magar,1476,7935.45,2026-09-28 08:18:09,OR2K,Restaurant,Lalitpur,POS,Web Browser,0
+TXN00283,CUST010,Rajesh Rai,8903,7330.63,2026-08-16 12:24:14,NTC Recharge,Utilities,Pokhara,POS,Mobile App,0
+TXN00522,CUST018,Rajesh Chhetri,0645,1480.23,2026-09-09 14:06:09,Himalayan Java,Restaurant,Kathmandu,POS,ATM,0
+TXN00514,CUST018,Rajesh Chhetri,3115,3962.17,2026-08-09 18:04:05,OR2K,Restaurant,Kathmandu,POS,ATM,0
+TXN00338,CUST012,Nabin Lama,9669,7728.42,2026-09-17 16:58:05,Annapurna Gold House,Jewelry,Kathmandu,POS,Mobile App,0
+TXN00470,CUST017,Sarmila Poudel,3886,2000.0,2026-08-25 10:58:50,Nepal Electricity Authority,Utilities,Biratnagar,ATM Withdrawal,ATM,0
+TXN00621,CUST021,Ganesh Shrestha,0410,1332.47,2026-08-23 16:24:18,Nepal Electricity Authority,Utilities,Kathmandu,Mobile Payment,Card Terminal,0
+TXN00042,CUST002,Sanjay Chhetri,9798,3769.39,2026-09-06 11:29:31,Himalayan Java,Restaurant,Dhangadhi,POS,Web Browser,0
+TXN00693,CUST025,Pramod Poudel,7450,5836.32,2026-08-10 10:58:26,Pokhara Travels,Travel,Dharan,Mobile Payment,Mobile App,0
+TXN00444,CUST016,Roshan Bhattarai,6951,1948.19,2026-09-14 17:27:13,Big Mart,Grocery,Dharan,POS,Mobile App,0
+TXN00877,CUST031,Bandana Lama,3522,8671.23,2026-08-31 17:21:30,Home Decor Nepal,Home Goods,Janakpur,POS,Mobile App,0
+TXN00270,CUST010,Rajesh Rai,3912,9288.34,2026-08-17 14:06:46,Alpha Pharmacy,Pharmacy,Pokhara,POS,Mobile App,0
+TXN00992,CUST035,Ashok KC,3705,10149.14,2026-09-22 13:25:12,Alpha Pharmacy,Pharmacy,Biratnagar,Mobile Payment,Mobile App,0
+TXN00245,CUST009,Menuka Acharya,8022,1858.28,2026-09-25 19:09:11,NTC Recharge,Utilities,Pokhara,POS,ATM,0
+TXN00957,CUST034,Sarita KC,8313,7555.61,2026-09-09 21:39:16,Nepal Oil Corporation Pump,Fuel,Nepalgunj,Online,Mobile App,0
+TXN00171,CUST007,Roshan Subedi,2522,448.88,2026-08-11 20:51:04,Electronics Store,Electronics,Bhaktapur,Online,Mobile App,1
+TXN00327,CUST012,Nabin Lama,9669,6722.59,2026-08-13 07:15:27,Himalayan Java,Restaurant,Kathmandu,Online,ATM,0
+TXN00502,CUST018,Rajesh Chhetri,3115,3062.35,2026-10-05 07:21:00,Annapurna Gold House,Jewelry,Lalitpur,Mobile Payment,ATM,0
+TXN00626,CUST022,Rajesh Basnet,7606,1098.43,2026-10-05 18:37:34,United Colors Outlet,Clothing & Apparel,Butwal,Online,ATM,0
+TXN00287,CUST010,Rajesh Rai,8903,94399.35,2026-10-05 03:17:49,CG Digital,Electronics,Pokhara,Online,ATM,1
+TXN00526,CUST019,Deepak Magar,2165,9333.09,2026-09-19 17:18:31,SastoDeal,Online Retail,Lalitpur,POS,Web Browser,0
+TXN00197,CUST007,Roshan Subedi,3920,1007.48,2026-08-30 13:38:44,NTC Recharge,Utilities,Kathmandu,POS,POS Terminal,0
+TXN00259,CUST009,Menuka Acharya,8022,910.98,2026-09-13 15:37:12,NTC Recharge,Utilities,Butwal,Mobile Payment,ATM,0
+TXN00374,CUST013,Kamala Rai,8742,2025.63,2026-10-05 07:42:18,Foodmandu,Online Retail,Biratnagar,International,Web Browser,0
+TXN00793,CUST028,Kiran Basnet,6897,472.88,2026-09-16 20:04:26,Norvic Hospital,Healthcare,Itahari,Online,ATM,0
+TXN00671,CUST023,Shanti Acharya,2531,1925.51,2026-08-12 10:23:28,Grande Hospital,Healthcare,Biratnagar,Mobile Payment,Mobile App,0
+TXN00017,CUST001,Roshan Rai,4352,5656.25,2026-08-10 14:01:26,Home Decor Nepal,Home Goods,Pokhara,POS,POS Terminal,0
+TXN00507,CUST018,Rajesh Chhetri,0803,1906.55,2026-08-19 09:26:31,Bhatbhateni Supermarket,Grocery,Lalitpur,POS,ATM,0
+TXN00364,CUST013,Kamala Rai,4708,4749.9,2026-08-24 12:58:22,Himalayan Java,Restaurant,Biratnagar,Online,POS Terminal,0
+TXN00814,CUST029,Suresh Khadka,8543,859.14,2026-08-09 10:13:24,British Council,Education,Birgunj,Mobile Payment,Card Terminal,0
+TXN00300,CUST010,Rajesh Rai,8903,4631.27,2026-09-14 13:12:12,Electronics Store,Electronics,Pokhara,POS,POS Terminal,0
+TXN00329,CUST012,Nabin Lama,9669,3838.22,2026-09-05 14:34:25,Bajeko Sekuwa,Restaurant,Kathmandu,POS,Mobile App,0
+TXN00202,CUST007,Roshan Subedi,2522,514.23,2026-09-21 14:53:24,NTC Recharge,Utilities,Kathmandu,POS,Mobile App,0
+TXN00114,CUST004,Milan Poudel,1713,9092.84,2026-09-04 16:52:48,NTC Recharge,Utilities,Nepalgunj,Online,Mobile App,0
+TXN00154,CUST006,Bikash Basnet,4719,1312.66,2026-09-02 19:12:53,QFX Cinemas,Entertainment,Butwal,Mobile Payment,Web Browser,0
+TXN00404,CUST014,Renuka Bista,4000,5098.99,2026-09-23 14:47:26,Daraz Nepal,Online Retail,Dhangadhi,POS,Web Browser,0
+TXN00639,CUST022,Rajesh Basnet,6367,1819.56,2026-09-03 21:28:51,Sagarmatha Jewellers,Jewelry,Butwal,Online,Card Terminal,0
+TXN00563,CUST020,Yubraj Karki,7894,10466.66,2026-09-09 09:15:23,Annapurna Gold House,Jewelry,Biratnagar,Online,ATM,0
+TXN00911,CUST033,Diwas Gurung,9201,2532.54,2026-10-02 01:21:41,Neoteric Solution,Electronics,Dharan,Online,Card Terminal,0
+TXN00071,CUST003,Sabitri Karki,3750,2719.7,2026-08-31 19:43:45,Grande Hospital,Healthcare,Birgunj,POS,Mobile App,0
+TXN00379,CUST013,Kamala Rai,4708,4217.63,2026-09-18 13:33:43,Foodmandu,Online Retail,Biratnagar,International,Mobile App,0
+TXN00603,CUST020,Yubraj Karki,4332,2685.62,2026-09-21 16:55:50,Yeti Fashion,Clothing & Apparel,Biratnagar,Mobile Payment,ATM,0
+TXN00348,CUST012,Nabin Lama,0251,4848.94,2026-08-24 12:54:20,Himalayan Java,Restaurant,Kathmandu,POS,Mobile App,0
+TXN00353,CUST012,Nabin Lama,4342,2000.0,2026-09-04 07:22:35,Sagarmatha Jewellers,Jewelry,Kathmandu,ATM Withdrawal,ATM,0
+TXN00999,CUST035,Ashok KC,9121,11579.37,2026-08-21 18:34:41,Sajha Fuel Station,Fuel,Janakpur,Mobile Payment,Mobile App,0
+TXN00557,CUST019,Deepak Magar,1476,5627.04,2026-09-05 10:37:42,Bajeko Sekuwa,Restaurant,Lalitpur,Mobile Payment,Web Browser,0
+TXN00459,CUST017,Sarmila Poudel,3886,1167.82,2026-08-30 12:47:05,Nepal Electricity Authority,Utilities,Biratnagar,Online,Mobile App,0
+TXN00187,CUST007,Roshan Subedi,3920,1267.52,2026-09-15 13:16:37,Home Decor Nepal,Home Goods,Kathmandu,Mobile Payment,POS Terminal,0
+TXN00764,CUST027,Ramesh Sharma,3898,4115.42,2026-09-04 09:57:58,Salesberry,Grocery,Nepalgunj,Mobile Payment,Web Browser,0
+TXN00590,CUST020,Yubraj Karki,7894,3635.35,2026-09-28 09:04:42,Annapurna Gold House,Jewelry,Biratnagar,POS,ATM,0
+TXN00720,CUST026,Renuka Adhikari,1124,4795.97,2026-08-31 14:10:34,Foodmandu,Online Retail,Janakpur,Mobile Payment,ATM,0
+TXN00175,CUST007,Roshan Subedi,1527,1683.3,2026-08-20 14:52:20,Home Decor Nepal,Home Goods,Kathmandu,POS,Mobile App,0
+TXN00489,CUST018,Rajesh Chhetri,0645,1902.54,2026-08-23 15:58:51,OR2K,Restaurant,Kathmandu,Mobile Payment,Card Terminal,0
+TXN00389,CUST014,Renuka Bista,4000,7286.33,2026-09-13 21:03:40,Fun World,Entertainment,Hetauda,Mobile Payment,Web Browser,0
+TXN00485,CUST018,Rajesh Chhetri,3115,2850.11,2026-10-01 14:57:59,Big Mart,Grocery,Kathmandu,POS,ATM,0
+TXN00843,CUST030,Kalpana Basnet,9590,20000.0,2026-10-08 12:47:53,Nepal Electricity Authority,Utilities,Hetauda,ATM Withdrawal,ATM,0
+TXN00139,CUST005,Ashok Gurung,1899,10000.0,2026-08-09 17:21:00,Kathmandu University Fees,Education,Bharatpur,ATM Withdrawal,ATM,0
+TXN00041,CUST002,Sanjay Chhetri,6594,6683.25,2026-10-02 09:03:18,QFX Cinemas,Entertainment,Birgunj,Mobile Payment,POS Terminal,0
+TXN00605,CUST021,Ganesh Shrestha,0410,2010.59,2026-09-22 22:24:29,Buddha Air,Travel,Kathmandu,POS,Card Terminal,0
+TXN00456,CUST017,Sarmila Poudel,3886,1079.67,2026-09-09 08:42:55,Norvic Hospital,Healthcare,Biratnagar,POS,Mobile App,0
+TXN00151,CUST005,Ashok Gurung,6561,1287.58,2026-09-21 11:11:01,Yeti Airlines,Travel,Bharatpur,Online,Card Terminal,0
+TXN00117,CUST004,Milan Poudel,8056,12761.34,2026-09-20 17:18:36,Foodmandu,Online Retail,Nepalgunj,POS,Mobile App,0
+TXN00256,CUST009,Menuka Acharya,8022,1492.16,2026-09-28 21:24:40,Nepal Oil Corporation Pump,Fuel,Pokhara,Mobile Payment,ATM,0
+TXN00288,CUST010,Rajesh Rai,3912,8515.38,2026-09-23 13:47:02,Neoteric Solution,Electronics,Pokhara,Online,Mobile App,0
+TXN00822,CUST029,Suresh Khadka,8543,50.0,2026-08-29 17:28:47,British Council,Education,Birgunj,Mobile Payment,Card Terminal,0
+TXN00566,CUST020,Yubraj Karki,4332,2882.26,2026-10-04 20:10:32,Foodmandu,Online Retail,Biratnagar,Mobile Payment,ATM,0
+TXN00854,CUST030,Kalpana Basnet,1323,437.64,2026-09-08 11:04:00,Daraz Nepal,Online Retail,Hetauda,International,Web Browser,0
+TXN00749,CUST027,Ramesh Sharma,2858,3545.39,2026-08-24 10:05:22,Big Mart,Grocery,Nepalgunj,POS,Web Browser,0
+TXN00546,CUST019,Deepak Magar,1476,9305.37,2026-08-13 09:33:46,Living Style,Home Goods,Dharan,Mobile Payment,Web Browser,0
+TXN00122,CUST004,Milan Poudel,1713,4460.53,2026-09-11 01:12:44,Nepal Electricity Authority,Utilities,Nepalgunj,Mobile Payment,Mobile App,0
+TXN00882,CUST032,Kabita Shrestha,6132,1901.95,2026-08-12 09:18:52,Neoteric Solution,Electronics,Birgunj,POS,POS Terminal,0
+TXN00168,CUST006,Bikash Basnet,8167,1199.48,2026-09-03 17:03:53,QFX Cinemas,Entertainment,Dhangadhi,Mobile Payment,Web Browser,0
+TXN00156,CUST006,Bikash Basnet,8167,754.49,2026-08-20 19:07:54,Bajeko Sekuwa,Restaurant,Butwal,POS,Web Browser,0
+TXN00164,CUST006,Bikash Basnet,6770,566.57,2026-08-23 08:59:46,OR2K,Restaurant,Butwal,POS,Web Browser,0
+TXN00576,CUST020,Yubraj Karki,3696,2525.16,2026-09-17 09:14:26,United Colors Outlet,Clothing & Apparel,Biratnagar,Mobile Payment,POS Terminal,0
+TXN00104,CUST003,Sabitri Karki,3750,2294.73,2026-09-16 08:19:21,Sagarmatha Jewellers,Jewelry,Birgunj,POS,POS Terminal,0
+TXN00962,CUST034,Sarita KC,8313,9171.64,2026-09-24 17:53:59,OR2K,Restaurant,Biratnagar,Online,Mobile App,0
+TXN00297,CUST010,Rajesh Rai,3912,7053.78,2026-10-02 23:31:12,CG Digital,Electronics,Pokhara,Online,Mobile App,0
+TXN00785,CUST028,Kiran Basnet,6897,980.04,2026-08-21 15:26:59,Grande Hospital,Healthcare,Itahari,POS,ATM,0
+TXN00347,CUST012,Nabin Lama,9669,7477.92,2026-10-04 17:09:17,Annapurna Gold House,Jewelry,Kathmandu,Online,Mobile App,0
+TXN00487,CUST018,Rajesh Chhetri,0803,3111.58,2026-09-12 15:58:04,Sagarmatha Jewellers,Jewelry,Kathmandu,Online,POS Terminal,0
+TXN00458,CUST017,Sarmila Poudel,3886,1370.56,2026-09-07 21:40:54,Norvic Hospital,Healthcare,Biratnagar,Mobile Payment,Mobile App,0
+TXN00608,CUST021,Ganesh Shrestha,9577,4403.51,2026-09-06 01:45:31,SastoDeal,Online Retail,Butwal,Mobile Payment,Card Terminal,1
+TXN00372,CUST013,Kamala Rai,4708,4140.88,2026-08-26 08:40:34,Kathmandu University Fees,Education,Pokhara,Online,POS Terminal,0
+TXN00068,CUST003,Sabitri Karki,8502,32513.81,2026-09-14 22:05:43,SastoDeal,Online Retail,Butwal,International,Card Terminal,1
+TXN00647,CUST022,Rajesh Basnet,7606,509.38,2026-10-02 15:33:22,Annapurna Gold House,Jewelry,Butwal,Online,Card Terminal,0
+TXN00646,CUST022,Rajesh Basnet,4986,1164.46,2026-08-14 10:51:14,Sagarmatha Jewellers,Jewelry,Butwal,Mobile Payment,Card Terminal,0
+TXN00871,CUST031,Bandana Lama,3522,9837.73,2026-09-30 19:36:20,British Council,Education,Dharan,Online,Mobile App,0
+TXN00208,CUST008,Ramesh Acharya,8318,2134.02,2026-09-18 07:07:31,United Colors Outlet,Clothing & Apparel,Hetauda,POS,ATM,0
+TXN00366,CUST013,Kamala Rai,8742,4209.34,2026-08-24 20:24:25,United Colors Outlet,Clothing & Apparel,Biratnagar,Online,POS Terminal,0
+TXN00321,CUST011,Bikash Chhetri,6246,473.2,2026-09-10 15:34:08,Home Decor Nepal,Home Goods,Dharan,Mobile Payment,Card Terminal,0
+TXN00093,CUST003,Sabitri Karki,3750,2926.33,2026-10-02 18:08:05,Himalayan Java,Restaurant,Hetauda,Mobile Payment,Mobile App,0
+TXN00340,CUST012,Nabin Lama,0251,6889.93,2026-08-25 11:55:17,Daraz Nepal,Online Retail,Kathmandu,International,Web Browser,0
+TXN00055,CUST002,Sanjay Chhetri,9798,8546.71,2026-10-05 17:06:26,QFX Cinemas,Entertainment,Dhangadhi,Online,POS Terminal,0
+TXN00009,CUST001,Roshan Rai,9325,7449.11,2026-09-15 12:23:58,Living Style,Home Goods,Pokhara,Mobile Payment,ATM,0
+TXN00687,CUST024,Naresh Gurung,6018,1172.98,2026-08-26 09:27:09,Kathmandu University Fees,Education,Butwal,Mobile Payment,Card Terminal,0
+TXN00088,CUST003,Sabitri Karki,8502,880.49,2026-09-21 08:02:59,Grande Hospital,Healthcare,Birgunj,Online,Mobile App,0
+TXN00750,CUST027,Ramesh Sharma,2858,40220.34,2026-09-26 16:31:06,Home Decor Nepal,Home Goods,Nepalgunj,Mobile Payment,Web Browser,0
+TXN00100,CUST003,Sabitri Karki,3750,3294.32,2026-08-29 18:19:15,Daraz Nepal,Online Retail,Birgunj,International,Mobile App,0
+TXN00724,CUST026,Renuka Adhikari,1124,7044.06,2026-10-06 10:00:01,Himalayan Java,Restaurant,Janakpur,Online,ATM,0
+TXN00544,CUST019,Deepak Magar,2165,10000.0,2026-09-24 20:31:23,Living Style,Home Goods,Lalitpur,ATM Withdrawal,ATM,0
+TXN00324,CUST012,Nabin Lama,4342,43507.5,2026-08-31 17:36:39,British Council,Education,Kathmandu,POS,Mobile App,0
+TXN00499,CUST018,Rajesh Chhetri,3115,2464.54,2026-10-03 16:08:08,Annapurna Gold House,Jewelry,Lalitpur,Online,ATM,0
+TXN00134,CUST004,Milan Poudel,1713,9123.3,2026-08-20 10:57:01,Buddha Air,Travel,Nepalgunj,Mobile Payment,Mobile App,0
+TXN00658,CUST022,Rajesh Basnet,6367,1691.81,2026-09-12 10:07:58,Norvic Hospital,Healthcare,Butwal,Online,Card Terminal,0
+TXN00480,CUST018,Rajesh Chhetri,0803,2848.21,2026-10-04 17:06:35,Annapurna Gold House,Jewelry,Lalitpur,Mobile Payment,ATM,0
+TXN00325,CUST012,Nabin Lama,9669,20000.0,2026-08-28 09:23:11,OR2K,Restaurant,Kathmandu,ATM Withdrawal,ATM,0
+TXN00422,CUST015,Nabin Rai,6267,678.17,2026-09-18 17:36:08,Bhatbhateni Supermarket,Grocery,Kathmandu,POS,Mobile App,0
+TXN00155,CUST006,Bikash Basnet,8167,632.08,2026-08-11 08:39:12,SastoDeal,Online Retail,Butwal,International,Web Browser,0
+TXN00203,CUST007,Roshan Subedi,1527,1734.25,2026-10-02 12:26:58,Living Style,Home Goods,Kathmandu,POS,POS Terminal,0
+TXN00589,CUST020,Yubraj Karki,7894,1749.78,2026-09-30 14:30:52,Annapurna Gold House,Jewelry,Biratnagar,Online,ATM,0
+TXN00678,CUST024,Naresh Gurung,6018,58777.67,2026-08-14 22:40:40,Neoteric Solution,Electronics,Janakpur,ATM Withdrawal,ATM,1
+TXN00903,CUST033,Diwas Gurung,6929,3566.53,2026-09-20 09:52:59,Home Decor Nepal,Home Goods,Dharan,Mobile Payment,Card Terminal,0
+TXN00731,CUST026,Renuka Adhikari,0828,3189.03,2026-08-11 08:53:13,Himalayan Java,Restaurant,Janakpur,POS,POS Terminal,0
+TXN00886,CUST032,Kabita Shrestha,6815,1850.57,2026-08-18 15:51:00,Nepal Chemist,Pharmacy,Pokhara,POS,POS Terminal,0
+TXN00177,CUST007,Roshan Subedi,3920,1266.12,2026-10-06 12:29:03,Living Style,Home Goods,Kathmandu,POS,POS Terminal,0
+TXN00582,CUST020,Yubraj Karki,4332,4155.01,2026-08-24 17:43:29,Foodmandu,Online Retail,Biratnagar,Mobile Payment,ATM,0
+TXN00715,CUST025,Pramod Poudel,7450,8148.6,2026-09-16 16:58:44,Yeti Airlines,Travel,Dharan,POS,Mobile App,0
+TXN00928,CUST033,Diwas Gurung,9201,7800.58,2026-09-17 19:46:22,Big Mart,Grocery,Dharan,Mobile Payment,ATM,0
+TXN01000,CUST035,Ashok KC,9121,2592.23,2026-09-14 11:05:31,Nepal Chemist,Pharmacy,Biratnagar,Online,Mobile App,0
+TXN00454,CUST017,Sarmila Poudel,3886,1525.04,2026-08-20 07:18:20,NTC Recharge,Utilities,Biratnagar,Mobile Payment,Mobile App,0
+TXN00185,CUST007,Roshan Subedi,3920,1785.29,2026-09-06 13:19:54,Home Decor Nepal,Home Goods,Kathmandu,Online,POS Terminal,0
+TXN00686,CUST024,Naresh Gurung,6018,1885.11,2026-09-16 09:04:39,Fun World,Entertainment,Kathmandu,POS,Mobile App,0
+TXN00530,CUST019,Deepak Magar,1476,13092.29,2026-09-03 21:41:07,Home Decor Nepal,Home Goods,Dharan,Online,Web Browser,0
+TXN00394,CUST014,Renuka Bista,1646,9246.78,2026-09-08 19:58:58,QFX Cinemas,Entertainment,Dhangadhi,POS,Web Browser,0
+TXN00161,CUST006,Bikash Basnet,4719,898.36,2026-09-12 09:10:56,Foodmandu,Online Retail,Butwal,International,Mobile App,0
+TXN00565,CUST020,Yubraj Karki,4332,3304.83,2026-08-19 13:09:20,Annapurna Gold House,Jewelry,Biratnagar,Online,ATM,0
+TXN00664,CUST023,Shanti Acharya,2531,2377.76,2026-09-08 11:45:50,CG Digital,Electronics,Biratnagar,Online,Mobile App,0
+TXN00969,CUST035,Ashok KC,9121,9119.38,2026-09-11 10:26:03,Foodmandu,Online Retail,Janakpur,Online,Mobile App,0
+TXN00205,CUST007,Roshan Subedi,1527,1844.67,2026-09-05 20:33:44,NTC Recharge,Utilities,Itahari,POS,POS Terminal,1
+TXN00053,CUST002,Sanjay Chhetri,9798,5638.42,2026-08-17 12:22:49,NTC Recharge,Utilities,Birgunj,Online,POS Terminal,0
+TXN00423,CUST015,Nabin Rai,4161,687.55,2026-09-19 11:07:58,Foodmandu,Online Retail,Biratnagar,International,Web Browser,0
+TXN00898,CUST033,Diwas Gurung,6929,4900.84,2026-08-17 16:28:09,Home Decor Nepal,Home Goods,Dharan,Mobile Payment,POS Terminal,0
+TXN00669,CUST023,Shanti Acharya,2531,1815.29,2026-09-25 18:37:24,SastoDeal,Online Retail,Biratnagar,POS,Web Browser,1
+TXN00971,CUST035,Ashok KC,3705,7087.48,2026-08-31 15:33:55,Sajha Fuel Station,Fuel,Biratnagar,Online,ATM,0
+TXN00820,CUST029,Suresh Khadka,6580,705.55,2026-09-30 15:55:02,Kathmandu University Fees,Education,Itahari,Mobile Payment,POS Terminal,0
+TXN00482,CUST018,Rajesh Chhetri,0645,2429.1,2026-09-30 08:05:20,Himalayan Java,Restaurant,Kathmandu,Mobile Payment,ATM,0
+TXN00145,CUST005,Ashok Gurung,1899,729.48,2026-10-02 10:29:06,Kathmandu University Fees,Education,Bharatpur,Mobile Payment,Card Terminal,0
+TXN00403,CUST014,Renuka Bista,5314,3233.24,2026-09-06 08:07:04,Fun World,Entertainment,Dhangadhi,POS,Mobile App,0
+TXN00219,CUST009,Menuka Acharya,8022,1208.8,2026-09-16 20:52:28,Nepal Oil Corporation Pump,Fuel,Hetauda,POS,Web Browser,0
+TXN00977,CUST035,Ashok KC,0474,11710.18,2026-09-16 18:21:51,Nepal Chemist,Pharmacy,Biratnagar,POS,Mobile App,0
+TXN00384,CUST014,Renuka Bista,5314,1768.99,2026-09-22 18:10:49,SastoDeal,Online Retail,Hetauda,Online,Web Browser,0
+TXN00419,CUST015,Nabin Rai,4161,911.45,2026-10-07 14:55:51,Yeti Fashion,Clothing & Apparel,Kathmandu,POS,Mobile App,0
+TXN00562,CUST020,Yubraj Karki,3696,2598.42,2026-08-15 10:35:15,SastoDeal,Online Retail,Biratnagar,Mobile Payment,ATM,0
+TXN00666,CUST023,Shanti Acharya,0536,3929.37,2026-09-11 14:41:03,Electronics Store,Electronics,Biratnagar,Mobile Payment,Mobile App,0
+TXN00719,CUST026,Renuka Adhikari,1124,4073.81,2026-09-07 09:41:29,Foodmandu,Online Retail,Hetauda,POS,POS Terminal,0
+TXN00745,CUST027,Ramesh Sharma,3898,5911.95,2026-09-19 12:44:29,Big Mart,Grocery,Nepalgunj,Mobile Payment,Web Browser,0
+TXN00770,CUST027,Ramesh Sharma,3898,7062.47,2026-09-22 08:08:26,Bhatbhateni Supermarket,Grocery,Nepalgunj,POS,Card Terminal,0
+TXN00987,CUST035,Ashok KC,3705,11843.91,2026-08-09 11:57:46,SastoDeal,Online Retail,Janakpur,Online,Mobile App,0
+TXN00196,CUST007,Roshan Subedi,2522,995.8,2026-10-01 10:35:16,Home Decor Nepal,Home Goods,Kathmandu,POS,POS Terminal,0
+TXN00223,CUST009,Menuka Acharya,8022,1478.57,2026-09-07 17:50:36,Sajha Fuel Station,Fuel,Pokhara,Mobile Payment,ATM,0
+TXN00762,CUST027,Ramesh Sharma,3898,6443.99,2026-10-01 19:17:43,Annapurna Gold House,Jewelry,Nepalgunj,Online,Web Browser,0
+TXN00921,CUST033,Diwas Gurung,7075,4620.49,2026-09-09 15:06:34,Big Mart,Grocery,Dharan,Online,Card Terminal,0
+TXN00543,CUST019,Deepak Magar,1476,13592.94,2026-10-01 13:29:23,Living Style,Home Goods,Lalitpur,POS,Web Browser,0
+TXN00137,CUST005,Ashok Gurung,1899,2789.12,2026-09-13 17:04:56,Kathmandu University Fees,Education,Bharatpur,Mobile Payment,Card Terminal,0
+TXN00409,CUST014,Renuka Bista,5314,7941.43,2026-09-08 14:46:49,Bhatbhateni Supermarket,Grocery,Dhangadhi,Mobile Payment,POS Terminal,0
+TXN00334,CUST012,Nabin Lama,4342,5476.47,2026-09-28 14:55:09,Sagarmatha Jewellers,Jewelry,Kathmandu,Mobile Payment,Mobile App,0
+TXN00346,CUST012,Nabin Lama,0251,9028.28,2026-08-19 01:52:26,Himalayan Java,Restaurant,Kathmandu,Mobile Payment,Mobile App,0
+TXN00373,CUST013,Kamala Rai,8864,1704.11,2026-09-12 15:22:51,British Council,Education,Pokhara,Mobile Payment,POS Terminal,0
+TXN00475,CUST018,Rajesh Chhetri,0645,2457.26,2026-09-26 02:05:26,Himalayan Java,Restaurant,Lalitpur,Mobile Payment,ATM,0
+TXN00691,CUST025,Pramod Poudel,7450,8085.36,2026-09-04 13:52:14,Pokhara Travels,Travel,Dharan,Online,Mobile App,0
+TXN00455,CUST017,Sarmila Poudel,3886,19970.58,2026-09-16 23:03:42,Yeti Airlines,Travel,Lalitpur,International,ATM,1
+TXN00464,CUST017,Sarmila Poudel,4837,1351.1,2026-09-09 13:31:35,Grande Hospital,Healthcare,Biratnagar,POS,Mobile App,0
+TXN00472,CUST017,Sarmila Poudel,4837,1112.72,2026-08-19 13:02:17,Grande Hospital,Healthcare,Biratnagar,Mobile Payment,Mobile App,0
+TXN00428,CUST016,Roshan Bhattarai,6951,2012.25,2026-08-14 11:35:05,Big Mart,Grocery,Dharan,Mobile Payment,Mobile App,0
+TXN00432,CUST016,Roshan Bhattarai,6951,1751.57,2026-08-11 16:44:41,British Council,Education,Dharan,Mobile Payment,Mobile App,0
+TXN00416,CUST015,Nabin Rai,4161,506.46,2026-09-08 09:45:34,Yeti Fashion,Clothing & Apparel,Biratnagar,Mobile Payment,Mobile App,0
+TXN00214,CUST008,Ramesh Acharya,8318,4724.55,2026-08-10 13:32:49,Himalayan Java,Restaurant,Butwal,Mobile Payment,POS Terminal,0
+TXN00362,CUST013,Kamala Rai,8864,3189.49,2026-09-18 13:31:41,Himalayan Java,Restaurant,Pokhara,Online,POS Terminal,0
+TXN00869,CUST031,Bandana Lama,3522,8254.69,2026-09-02 08:59:29,Kathmandu University Fees,Education,Janakpur,POS,Mobile App,0
+TXN00129,CUST004,Milan Poudel,1713,10189.39,2026-09-23 11:31:40,Daraz Nepal,Online Retail,Nepalgunj,POS,Mobile App,0
+TXN00905,CUST033,Diwas Gurung,6929,4369.41,2026-08-23 05:26:01,Salesberry,Grocery,Dharan,POS,POS Terminal,1
+TXN00233,CUST009,Menuka Acharya,8022,522.12,2026-09-25 10:26:57,NTC Recharge,Utilities,Hetauda,POS,ATM,0
+TXN00555,CUST019,Deepak Magar,1476,10015.46,2026-08-29 08:32:16,Living Style,Home Goods,Dharan,POS,Web Browser,0
+TXN00421,CUST015,Nabin Rai,4161,572.47,2026-09-29 11:22:18,Bhatbhateni Supermarket,Grocery,Kathmandu,Mobile Payment,Mobile App,0
+TXN00471,CUST017,Sarmila Poudel,4837,1253.28,2026-09-14 18:00:58,NTC Recharge,Utilities,Biratnagar,Online,POS Terminal,0
+TXN00044,CUST002,Sanjay Chhetri,6594,5000.0,2026-09-03 12:18:04,Yeti Airlines,Travel,Birgunj,ATM Withdrawal,ATM,0
+TXN00695,CUST025,Pramod Poudel,7450,76092.82,2026-08-22 04:33:44,Sagarmatha Jewellers,Jewelry,Butwal,International,Web Browser,1
+TXN00308,CUST010,Rajesh Rai,8903,2000.0,2026-09-04 19:36:09,NTC Recharge,Utilities,Pokhara,ATM Withdrawal,ATM,0
+TXN00443,CUST016,Roshan Bhattarai,6951,333.48,2026-08-11 09:32:54,Daraz Nepal,Online Retail,Bhaktapur,Online,Web Browser,1
+TXN00022,CUST002,Sanjay Chhetri,6594,4371.78,2026-09-22 16:47:01,Yeti Airlines,Travel,Dhangadhi,Online,POS Terminal,0
+TXN00377,CUST013,Kamala Rai,8742,3676.14,2026-08-27 09:28:46,Kathmandu University Fees,Education,Pokhara,Mobile Payment,POS Terminal,0
+TXN00805,CUST028,Kiran Basnet,6897,930.89,2026-08-23 10:36:49,Pokhara Travels,Travel,Itahari,Online,Web Browser,0
+TXN00264,CUST010,Rajesh Rai,3912,6698.59,2026-09-03 12:59:11,CG Digital,Electronics,Pokhara,Online,Mobile App,0
+TXN00816,CUST029,Suresh Khadka,6580,666.78,2026-09-26 20:53:36,NTC Recharge,Utilities,Birgunj,Online,Card Terminal,0
+TXN00179,CUST007,Roshan Subedi,2522,241.03,2026-09-20 17:01:24,Nepal Electricity Authority,Utilities,Kathmandu,Mobile Payment,POS Terminal,0
+TXN00857,CUST031,Bandana Lama,3522,3478.26,2026-09-02 11:06:08,Nepal Chemist,Pharmacy,Dharan,POS,Mobile App,0
+TXN00838,CUST030,Kalpana Basnet,9590,1025.22,2026-09-19 06:28:26,Nepal Oil Corporation Pump,Fuel,Hetauda,Mobile Payment,ATM,0
+TXN00148,CUST005,Ashok Gurung,1899,692.84,2026-09-13 07:31:01,Pokhara Travels,Travel,Bharatpur,Online,Card Terminal,0
+TXN00726,CUST026,Renuka Adhikari,1124,8437.68,2026-09-05 15:10:27,SastoDeal,Online Retail,Janakpur,Online,ATM,0
+TXN00369,CUST013,Kamala Rai,8864,5693.82,2026-09-16 13:14:11,British Council,Education,Pokhara,Online,POS Terminal,0
+TXN00839,CUST030,Kalpana Basnet,1323,610.29,2026-08-18 07:24:05,Nepal Electricity Authority,Utilities,Hetauda,POS,ATM,0
+TXN00751,CUST027,Ramesh Sharma,3898,6629.52,2026-09-14 13:28:55,Big Mart,Grocery,Nepalgunj,POS,Web Browser,0
+TXN00777,CUST027,Ramesh Sharma,2858,8363.73,2026-09-27 19:52:15,Annapurna Gold House,Jewelry,Nepalgunj,POS,Web Browser,0
+TXN00821,CUST029,Suresh Khadka,9726,487.64,2026-08-24 10:18:07,Nepal Electricity Authority,Utilities,Pokhara,Mobile Payment,Card Terminal,0
+TXN00466,CUST017,Sarmila Poudel,3886,2089.95,2026-08-12 06:23:42,Grande Hospital,Healthcare,Biratnagar,Mobile Payment,Mobile App,0
+TXN00652,CUST022,Rajesh Basnet,7606,13842.06,2026-09-06 00:59:46,Pokhara Travels,Travel,Nepalgunj,International,POS Terminal,1
+TXN00354,CUST012,Nabin Lama,9669,8726.06,2026-09-04 17:28:03,Annapurna Gold House,Jewelry,Kathmandu,Mobile Payment,Mobile App,0
+TXN00797,CUST028,Kiran Basnet,6897,809.13,2026-08-14 10:46:15,Buddha Air,Travel,Itahari,Online,ATM,0
+TXN00925,CUST033,Diwas Gurung,9201,5491.41,2026-09-27 09:04:48,Living Style,Home Goods,Dharan,Online,Card Terminal,0
+TXN00503,CUST018,Rajesh Chhetri,0645,1607.98,2026-08-30 22:59:43,Salesberry,Grocery,Lalitpur,Mobile Payment,ATM,0
+TXN00700,CUST025,Pramod Poudel,7450,66145.95,2026-09-23 04:17:05,Sagarmatha Jewellers,Jewelry,Biratnagar,ATM Withdrawal,Web Browser,1
+TXN00244,CUST009,Menuka Acharya,8022,1134.17,2026-08-17 19:55:22,NTC Recharge,Utilities,Pokhara,POS,ATM,0
+TXN00461,CUST017,Sarmila Poudel,4837,1271.05,2026-08-13 12:01:40,Nepal Electricity Authority,Utilities,Biratnagar,Online,Mobile App,0
+TXN00729,CUST026,Renuka Adhikari,0828,7464.51,2026-08-16 13:15:46,Foodmandu,Online Retail,Janakpur,POS,POS Terminal,0
+TXN00808,CUST029,Suresh Khadka,8543,6249.9,2026-09-12 21:03:37,Living Style,Home Goods,Birgunj,Mobile Payment,Card Terminal,0
+TXN00703,CUST025,Pramod Poudel,7450,5920.46,2026-08-09 14:45:14,Daraz Nepal,Online Retail,Dharan,POS,Mobile App,0
+TXN00290,CUST010,Rajesh Rai,8903,6432.45,2026-09-18 12:00:10,Neoteric Solution,Electronics,Pokhara,POS,Mobile App,0
+TXN00396,CUST014,Renuka Bista,5314,7411.29,2026-09-18 17:07:43,Fun World,Entertainment,Dhangadhi,Mobile Payment,ATM,0
+TXN00661,CUST022,Rajesh Basnet,4986,1448.79,2026-08-18 09:43:45,United Colors Outlet,Clothing & Apparel,Butwal,POS,Web Browser,0
+TXN00586,CUST020,Yubraj Karki,7894,4202.45,2026-09-12 11:48:35,Annapurna Gold House,Jewelry,Biratnagar,Online,ATM,0
+TXN00488,CUST018,Rajesh Chhetri,3115,1195.99,2026-09-29 10:01:05,Big Mart,Grocery,Janakpur,POS,ATM,0
+TXN00665,CUST023,Shanti Acharya,2531,3020.36,2026-08-30 23:12:05,CG Digital,Electronics,Biratnagar,Mobile Payment,Mobile App,0
+TXN00021,CUST002,Sanjay Chhetri,6594,4846.7,2026-09-02 18:26:11,QFX Cinemas,Entertainment,Dhangadhi,POS,POS Terminal,0
+TXN00076,CUST003,Sabitri Karki,8502,2425.41,2026-10-05 17:17:24,Sagarmatha Jewellers,Jewelry,Birgunj,Online,POS Terminal,0
+TXN00559,CUST020,Yubraj Karki,3696,3948.68,2026-09-17 18:10:06,United Colors Outlet,Clothing & Apparel,Biratnagar,Mobile Payment,Card Terminal,0
+TXN00578,CUST020,Yubraj Karki,4332,3339.98,2026-10-02 13:21:36,SastoDeal,Online Retail,Biratnagar,Online,POS Terminal,0
+TXN00823,CUST029,Suresh Khadka,8543,820.91,2026-08-26 19:41:29,British Council,Education,Birgunj,POS,Card Terminal,0
+TXN00644,CUST022,Rajesh Basnet,7606,2303.37,2026-08-24 22:23:36,Sagarmatha Jewellers,Jewelry,Butwal,Mobile Payment,ATM,0
+TXN00230,CUST009,Menuka Acharya,8022,1411.55,2026-08-25 20:54:04,Nepal Electricity Authority,Utilities,Pokhara,Online,ATM,0
+TXN00832,CUST030,Kalpana Basnet,1323,1296.38,2026-08-23 11:31:18,Nepal Oil Corporation Pump,Fuel,Hetauda,Mobile Payment,Mobile App,1
+TXN00581,CUST020,Yubraj Karki,3696,9451.23,2026-09-30 19:55:13,Buddha Air,Travel,Butwal,International,ATM,1
+TXN00397,CUST014,Renuka Bista,1646,5458.21,2026-09-28 11:44:23,Big Mart,Grocery,Dhangadhi,POS,Web Browser,0
+TXN00060,CUST002,Sanjay Chhetri,6594,5717.13,2026-09-06 13:20:05,Fun World,Entertainment,Birgunj,Online,POS Terminal,0
+TXN00577,CUST020,Yubraj Karki,3696,2234.26,2026-09-29 19:21:36,Yeti Fashion,Clothing & Apparel,Biratnagar,Online,ATM,0
+TXN00004,CUST001,Roshan Rai,4352,35219.12,2026-09-16 16:46:52,Annapurna Gold House,Jewelry,Pokhara,POS,ATM,0
+TXN00973,CUST035,Ashok KC,0474,6221.11,2026-08-11 09:01:13,Foodmandu,Online Retail,Biratnagar,International,Mobile App,0
+TXN00007,CUST001,Roshan Rai,9325,5888.2,2026-09-09 15:37:35,Sajha Fuel Station,Fuel,Pokhara,POS,ATM,0
+TXN00240,CUST009,Menuka Acharya,8022,2052.99,2026-09-30 18:29:32,NTC Recharge,Utilities,Hetauda,Mobile Payment,ATM,0
+TXN00954,CUST034,Sarita KC,8313,8873.14,2026-08-24 10:25:18,Kathmandu University Fees,Education,Biratnagar,POS,Mobile App,0
+TXN00998,CUST035,Ashok KC,9121,10614.47,2026-10-06 16:22:03,SastoDeal,Online Retail,Janakpur,International,Web Browser,0
+TXN00756,CUST027,Ramesh Sharma,2858,6642.82,2026-08-25 06:45:25,OR2K,Restaurant,Nepalgunj,POS,Web Browser,0
+TXN00040,CUST002,Sanjay Chhetri,9798,6539.39,2026-08-23 15:55:22,Fun World,Entertainment,Birgunj,POS,POS Terminal,0
+TXN00807,CUST029,Suresh Khadka,8543,729.14,2026-10-01 12:19:36,Nepal Electricity Authority,Utilities,Pokhara,Online,Card Terminal,0
+TXN00997,CUST035,Ashok KC,3705,7841.62,2026-08-09 17:29:59,Sajha Fuel Station,Fuel,Janakpur,Online,Mobile App,0
+TXN00742,CUST026,Renuka Adhikari,0828,4764.02,2026-08-18 15:31:31,Bajeko Sekuwa,Restaurant,Janakpur,Mobile Payment,POS Terminal,0
+TXN00174,CUST007,Roshan Subedi,2522,1193.18,2026-08-11 16:17:57,NTC Recharge,Utilities,Kathmandu,Online,Web Browser,0
+TXN00738,CUST026,Renuka Adhikari,0828,10245.55,2026-09-06 15:16:37,Bajeko Sekuwa,Restaurant,Janakpur,Mobile Payment,POS Terminal,0
+TXN00634,CUST022,Rajesh Basnet,4986,2354.73,2026-08-29 11:46:25,Sagarmatha Jewellers,Jewelry,Butwal,Online,Web Browser,0
+TXN00018,CUST001,Roshan Rai,9325,162877.45,2026-09-20 00:58:53,Daraz Nepal,Online Retail,Janakpur,Online,Mobile App,1
+TXN00965,CUST034,Sarita KC,1773,8201.03,2026-08-16 13:22:04,Kathmandu University Fees,Education,Nepalgunj,Mobile Payment,Mobile App,0
+TXN00824,CUST029,Suresh Khadka,8543,365.94,2026-09-20 10:20:24,British Council,Education,Pokhara,Mobile Payment,Card Terminal,0
+TXN00892,CUST032,Kabita Shrestha,6132,1412.57,2026-09-11 11:57:17,Fun World,Entertainment,Pokhara,POS,POS Terminal,0
+TXN00067,CUST003,Sabitri Karki,3750,2196.38,2026-10-05 18:59:57,Foodmandu,Online Retail,Birgunj,Mobile Payment,Mobile App,0
+TXN00702,CUST025,Pramod Poudel,7450,9995.54,2026-10-07 11:37:50,Buddha Air,Travel,Dharan,POS,Card Terminal,0
+TXN00819,CUST029,Suresh Khadka,9726,987.44,2026-09-12 14:26:32,Nepal Electricity Authority,Utilities,Birgunj,Mobile Payment,Card Terminal,0
+TXN00059,CUST002,Sanjay Chhetri,9798,7437.42,2026-09-09 16:41:16,OR2K,Restaurant,Birgunj,POS,POS Terminal,0
+TXN00792,CUST028,Kiran Basnet,6897,228.77,2026-09-30 14:13:35,Norvic Hospital,Healthcare,Itahari,Mobile Payment,ATM,0
+TXN00561,CUST020,Yubraj Karki,3696,2448.26,2026-09-20 10:28:12,Daraz Nepal,Online Retail,Kathmandu,POS,POS Terminal,0
+TXN00804,CUST028,Kiran Basnet,6897,832.49,2026-08-23 10:53:39,Yeti Airlines,Travel,Birgunj,POS,Card Terminal,0
+TXN00165,CUST006,Bikash Basnet,4719,613.43,2026-09-29 12:03:23,Fun World,Entertainment,Butwal,Mobile Payment,Web Browser,0
+TXN00571,CUST020,Yubraj Karki,3696,3187.91,2026-08-10 21:14:06,United Colors Outlet,Clothing & Apparel,Biratnagar,Online,Card Terminal,0
+TXN00988,CUST035,Ashok KC,0474,328.73,2026-09-04 04:44:43,Fun World,Entertainment,Dharan,Online,Mobile App,1
+TXN00542,CUST019,Deepak Magar,2165,38330.97,2026-08-12 23:53:52,CG Digital,Electronics,Hetauda,ATM Withdrawal,POS Terminal,1
+TXN00617,CUST021,Ganesh Shrestha,9577,2023.65,2026-09-15 09:43:56,Yeti Airlines,Travel,Kathmandu,Mobile Payment,ATM,0
+TXN00252,CUST009,Menuka Acharya,8022,939.86,2026-09-20 22:38:56,Kathmandu University Fees,Education,Pokhara,Mobile Payment,ATM,0
+TXN00072,CUST003,Sabitri Karki,3750,1584.73,2026-09-30 18:32:18,Sagarmatha Jewellers,Jewelry,Birgunj,Online,Mobile App,0
+TXN00452,CUST017,Sarmila Poudel,4837,1091.83,2026-09-10 16:29:02,Grande Hospital,Healthcare,Biratnagar,Mobile Payment,POS Terminal,0
+TXN00026,CUST002,Sanjay Chhetri,9798,6297.12,2026-08-18 14:05:46,Fun World,Entertainment,Birgunj,Mobile Payment,POS Terminal,0
+TXN00450,CUST016,Roshan Bhattarai,6951,1810.44,2026-09-07 13:43:01,Yeti Fashion,Clothing & Apparel,Dharan,POS,POS Terminal,0
+TXN00739,CUST026,Renuka Adhikari,2417,8017.47,2026-08-19 14:11:22,Himalayan Java,Restaurant,Janakpur,POS,POS Terminal,0
+TXN00674,CUST023,Shanti Acharya,0536,4433.22,2026-08-25 14:00:56,Electronics Store,Electronics,Biratnagar,POS,Mobile App,0
+TXN00344,CUST012,Nabin Lama,0251,3852.92,2026-09-26 12:44:18,OR2K,Restaurant,Kathmandu,Online,Mobile App,0
+TXN00200,CUST007,Roshan Subedi,3920,8134.97,2026-09-09 01:18:16,CG Digital,Electronics,Kathmandu,Mobile Payment,POS Terminal,1
+TXN00643,CUST022,Rajesh Basnet,7606,20000.0,2026-09-03 12:16:16,Yeti Fashion,Clothing & Apparel,Butwal,ATM Withdrawal,ATM,0
+TXN00815,CUST029,Suresh Khadka,9726,711.96,2026-09-04 20:46:07,British Council,Education,Birgunj,Online,Mobile App,0
+TXN00231,CUST009,Menuka Acharya,8022,1539.59,2026-09-08 14:10:34,Nepal Electricity Authority,Utilities,Hetauda,Mobile Payment,ATM,0
+TXN00066,CUST003,Sabitri Karki,8502,2755.58,2026-08-23 07:01:25,Annapurna Gold House,Jewelry,Nepalgunj,POS,Mobile App,1
+TXN00518,CUST018,Rajesh Chhetri,0645,2097.3,2026-08-23 19:47:56,OR2K,Restaurant,Kathmandu,Online,ATM,0
+TXN00299,CUST010,Rajesh Rai,3912,10370.03,2026-08-17 16:39:17,Alpha Pharmacy,Pharmacy,Pokhara,Mobile Payment,Mobile App,0
+TXN00801,CUST028,Kiran Basnet,6897,764.85,2026-09-10 22:41:48,Pokhara Travels,Travel,Itahari,Online,ATM,0
+TXN00390,CUST014,Renuka Bista,4000,12280.82,2026-09-03 13:02:24,Norvic Hospital,Healthcare,Dhangadhi,Mobile Payment,Web Browser,0
+TXN00401,CUST014,Renuka Bista,4000,8441.67,2026-10-05 09:12:07,Big Mart,Grocery,Hetauda,Online,Web Browser,0
+TXN00058,CUST002,Sanjay Chhetri,9798,9455.85,2026-08-10 15:21:18,Bajeko Sekuwa,Restaurant,Dhangadhi,Mobile Payment,POS Terminal,0
+TXN00660,CUST022,Rajesh Basnet,7606,2265.55,2026-10-06 22:08:25,United Colors Outlet,Clothing & Apparel,Butwal,Online,Card Terminal,0
+TXN00826,CUST030,Kalpana Basnet,9590,1455.75,2026-08-31 10:48:06,Sajha Fuel Station,Fuel,Hetauda,POS,ATM,0
+TXN00474,CUST017,Sarmila Poudel,4837,1381.65,2026-10-01 00:10:15,Nepal Electricity Authority,Utilities,Biratnagar,Mobile Payment,Mobile App,0
+TXN00359,CUST013,Kamala Rai,4708,2512.88,2026-09-13 13:37:26,British Council,Education,Pokhara,POS,POS Terminal,0
+TXN00180,CUST007,Roshan Subedi,2522,1305.2,2026-09-08 12:58:08,CG Digital,Electronics,Birgunj,POS,Mobile App,1
+TXN00257,CUST009,Menuka Acharya,8022,1058.65,2026-08-23 17:24:59,Nepal Electricity Authority,Utilities,Biratnagar,Online,ATM,1
+TXN00350,CUST012,Nabin Lama,9669,26345.86,2026-08-20 22:20:09,Annapurna Gold House,Jewelry,Kathmandu,Mobile Payment,Card Terminal,1
+TXN00157,CUST006,Bikash Basnet,8167,1062.55,2026-09-27 01:45:35,Fun World,Entertainment,Butwal,Mobile Payment,Web Browser,0
+TXN00015,CUST001,Roshan Rai,4352,9567.65,2026-09-15 17:43:36,Living Style,Home Goods,Pokhara,Mobile Payment,ATM,0
+TXN00583,CUST020,Yubraj Karki,7894,3311.12,2026-09-09 20:36:02,SastoDeal,Online Retail,Biratnagar,Online,ATM,0
+TXN00045,CUST002,Sanjay Chhetri,9798,6666.56,2026-09-03 17:23:48,Fun World,Entertainment,Dhangadhi,Mobile Payment,ATM,0
+TXN00326,CUST012,Nabin Lama,0251,5157.62,2026-09-24 09:47:42,Himalayan Java,Restaurant,Kathmandu,POS,Mobile App,0
+TXN00743,CUST026,Renuka Adhikari,1124,90.88,2026-09-02 05:01:18,CG Digital,Electronics,Nepalgunj,Online,Mobile App,1
+TXN00216,CUST008,Ramesh Acharya,8318,10000.0,2026-08-24 10:47:59,United Colors Outlet,Clothing & Apparel,Hetauda,ATM Withdrawal,ATM,0
+TXN00787,CUST028,Kiran Basnet,6897,908.86,2026-10-03 20:37:01,Norvic Hospital,Healthcare,Birgunj,POS,ATM,0
+TXN00194,CUST007,Roshan Subedi,1527,768.53,2026-10-07 12:14:14,NTC Recharge,Utilities,Kathmandu,POS,POS Terminal,0
+TXN00864,CUST031,Bandana Lama,3522,8529.58,2026-08-14 14:45:59,Kathmandu University Fees,Education,Dharan,POS,Mobile App,0
+TXN00516,CUST018,Rajesh Chhetri,0645,12712.19,2026-08-11 02:22:00,United Colors Outlet,Clothing & Apparel,Bharatpur,Mobile Payment,ATM,1
+TXN00861,CUST031,Bandana Lama,3522,11773.32,2026-08-26 12:07:35,Home Decor Nepal,Home Goods,Dharan,Mobile Payment,Mobile App,0
+TXN00866,CUST031,Bandana Lama,3522,6656.94,2026-10-02 09:54:34,NTC Recharge,Utilities,Janakpur,Online,Mobile App,0
+TXN00788,CUST028,Kiran Basnet,6897,1106.71,2026-09-17 13:11:43,Norvic Hospital,Healthcare,Itahari,Mobile Payment,Web Browser,0
+TXN00612,CUST021,Ganesh Shrestha,0410,1411.59,2026-08-22 20:13:59,NTC Recharge,Utilities,Kathmandu,Mobile Payment,Card Terminal,0
+TXN00453,CUST017,Sarmila Poudel,4837,4611.76,2026-08-26 21:34:36,Electronics Store,Electronics,Biratnagar,Mobile Payment,Card Terminal,1
+TXN00147,CUST005,Ashok Gurung,6561,611.64,2026-10-03 19:57:54,CG Digital,Electronics,Bharatpur,Online,Mobile App,0
+TXN00951,CUST034,Sarita KC,1773,9024.45,2026-09-28 10:06:00,Bajeko Sekuwa,Restaurant,Nepalgunj,Online,Mobile App,0
+TXN00449,CUST016,Roshan Bhattarai,6951,392.98,2026-09-07 10:32:17,United Colors Outlet,Clothing & Apparel,Dharan,Mobile Payment,Web Browser,0
+TXN00945,CUST034,Sarita KC,8313,277.1,2026-08-09 16:31:47,QFX Cinemas,Entertainment,Lalitpur,Online,Web Browser,1
+TXN00631,CUST022,Rajesh Basnet,7606,1045.11,2026-10-02 19:08:20,NTC Recharge,Utilities,Biratnagar,POS,Card Terminal,0
+TXN00447,CUST016,Roshan Bhattarai,6951,2487.66,2026-10-01 08:09:25,Yeti Fashion,Clothing & Apparel,Dharan,POS,Mobile App,0
+TXN00248,CUST009,Menuka Acharya,8022,4887.12,2026-08-19 03:37:52,Sagarmatha Jewellers,Jewelry,Pokhara,Mobile Payment,ATM,1
+TXN00070,CUST003,Sabitri Karki,8502,1761.75,2026-08-10 15:56:46,Norvic Hospital,Healthcare,Birgunj,Mobile Payment,Mobile App,0
+TXN00711,CUST025,Pramod Poudel,7450,8425.25,2026-09-18 12:21:38,Buddha Air,Travel,Dharan,POS,Mobile App,0
+TXN00781,CUST028,Kiran Basnet,6897,915.2,2026-09-28 10:22:32,Norvic Hospital,Healthcare,Birgunj,Online,ATM,0
+TXN00086,CUST003,Sabitri Karki,8502,2308.23,2026-08-28 12:54:41,Sagarmatha Jewellers,Jewelry,Birgunj,Online,Mobile App,0
+TXN00189,CUST007,Roshan Subedi,3920,1693.89,2026-08-20 13:05:31,Nepal Electricity Authority,Utilities,Kathmandu,POS,ATM,0
+TXN00398,CUST014,Renuka Bista,5314,16335.57,2026-10-07 11:56:31,Bhatbhateni Supermarket,Grocery,Dhangadhi,Online,Web Browser,0
+TXN00039,CUST002,Sanjay Chhetri,6594,3304.51,2026-10-04 12:44:03,Yeti Airlines,Travel,Birgunj,Online,POS Terminal,0
+TXN00235,CUST009,Menuka Acharya,8022,1814.3,2026-09-30 14:42:41,Sajha Fuel Station,Fuel,Pokhara,Mobile Payment,ATM,0
+TXN00115,CUST004,Milan Poudel,1713,445.81,2026-09-10 03:16:22,QFX Cinemas,Entertainment,Janakpur,Online,Mobile App,1
+TXN00936,CUST034,Sarita KC,8313,10000.0,2026-09-02 19:27:02,Daraz Nepal,Online Retail,Nepalgunj,ATM Withdrawal,ATM,0
+TXN00491,CUST018,Rajesh Chhetri,3115,3791.71,2026-09-07 12:51:27,Himalayan Java,Restaurant,Lalitpur,Online,ATM,0
+TXN00481,CUST018,Rajesh Chhetri,3115,9955.83,2026-08-27 23:23:08,Neoteric Solution,Electronics,Kathmandu,International,Card Terminal,1
+TXN00037,CUST002,Sanjay Chhetri,6594,6487.71,2026-09-01 16:37:09,QFX Cinemas,Entertainment,Birgunj,Online,POS Terminal,0
+TXN00531,CUST019,Deepak Magar,1476,10548.07,2026-10-01 17:42:59,Living Style,Home Goods,Dharan,Mobile Payment,Web Browser,0
+TXN00131,CUST004,Milan Poudel,8056,10171.49,2026-09-11 12:44:25,NTC Recharge,Utilities,Nepalgunj,Online,ATM,0
+TXN00206,CUST008,Ramesh Acharya,7905,1942.91,2026-10-08 13:41:59,Yeti Fashion,Clothing & Apparel,Hetauda,Online,POS Terminal,0
+TXN00991,CUST035,Ashok KC,9121,14922.41,2026-08-18 10:26:24,Sajha Fuel Station,Fuel,Biratnagar,Mobile Payment,Mobile App,0
+TXN00569,CUST020,Yubraj Karki,3696,9894.63,2026-09-24 16:37:02,British Council,Education,Biratnagar,POS,ATM,0
+TXN00089,CUST003,Sabitri Karki,8502,10733.48,2026-09-28 21:36:15,United Colors Outlet,Clothing & Apparel,Pokhara,Online,Card Terminal,1
+TXN00207,CUST008,Ramesh Acharya,3122,4923.4,2026-09-21 19:03:32,Himalayan Java,Restaurant,Hetauda,Mobile Payment,POS Terminal,0
+TXN00867,CUST031,Bandana Lama,3522,4410.74,2026-08-09 13:42:25,Alpha Pharmacy,Pharmacy,Janakpur,Online,Card Terminal,0
+TXN00123,CUST004,Milan Poudel,1713,12961.09,2026-09-28 12:03:25,Foodmandu,Online Retail,Nepalgunj,Mobile Payment,Mobile App,0
+TXN00780,CUST028,Kiran Basnet,6897,299.96,2026-09-19 12:02:41,Pokhara Travels,Travel,Itahari,Online,ATM,0
+TXN00112,CUST004,Milan Poudel,8056,10691.33,2026-08-26 15:31:26,Yeti Airlines,Travel,Nepalgunj,Online,Card Terminal,0
+TXN00268,CUST010,Rajesh Rai,3912,6878.9,2026-10-08 19:43:13,Alpha Pharmacy,Pharmacy,Pokhara,Mobile Payment,Card Terminal,0
+TXN00584,CUST020,Yubraj Karki,3696,2348.91,2026-08-30 17:52:51,United Colors Outlet,Clothing & Apparel,Biratnagar,Online,ATM,0
+TXN00840,CUST030,Kalpana Basnet,9590,1295.17,2026-08-16 11:34:25,Buddha Air,Travel,Hetauda,Mobile Payment,ATM,0
+TXN00294,CUST010,Rajesh Rai,3912,7676.86,2026-09-18 16:46:29,NTC Recharge,Utilities,Pokhara,POS,Mobile App,0
+TXN00849,CUST030,Kalpana Basnet,1323,1543.68,2026-08-14 10:00:17,NTC Recharge,Utilities,Hetauda,Online,ATM,0
+TXN00292,CUST010,Rajesh Rai,8903,321.24,2026-08-28 10:09:44,SastoDeal,Online Retail,Bharatpur,Online,Web Browser,1
+TXN00408,CUST014,Renuka Bista,4000,9821.15,2026-09-11 21:47:55,Salesberry,Grocery,Hetauda,Mobile Payment,Web Browser,0
+TXN00712,CUST025,Pramod Poudel,7450,8386.0,2026-08-31 18:49:24,Buddha Air,Travel,Dharan,POS,Mobile App,0
+TXN00733,CUST026,Renuka Adhikari,1124,4244.1,2026-08-30 06:38:34,SastoDeal,Online Retail,Janakpur,Mobile Payment,POS Terminal,0
+TXN00944,CUST034,Sarita KC,8313,11582.42,2026-09-01 18:52:07,SastoDeal,Online Retail,Biratnagar,POS,Mobile App,0
+TXN00263,CUST010,Rajesh Rai,8903,4754.46,2026-09-05 15:34:00,NTC Recharge,Utilities,Pokhara,Mobile Payment,Mobile App,0
+TXN00758,CUST027,Ramesh Sharma,2858,8470.46,2026-08-26 15:04:10,Big Mart,Grocery,Nepalgunj,Online,Web Browser,0
+TXN00172,CUST007,Roshan Subedi,2522,17101.6,2026-09-29 00:36:37,Buddha Air,Travel,Itahari,International,Mobile App,1
+TXN00336,CUST012,Nabin Lama,9669,5252.3,2026-09-23 13:13:37,Himalayan Java,Restaurant,Kathmandu,POS,Mobile App,0
+TXN00550,CUST019,Deepak Magar,2165,10787.01,2026-08-10 09:21:53,Foodmandu,Online Retail,Dharan,POS,Web Browser,0
+TXN00188,CUST007,Roshan Subedi,3920,464.63,2026-09-12 11:03:55,Home Decor Nepal,Home Goods,Kathmandu,Online,POS Terminal,0
+TXN00069,CUST003,Sabitri Karki,3750,1957.6,2026-09-19 09:29:43,Norvic Hospital,Healthcare,Birgunj,POS,Mobile App,0
+TXN00501,CUST018,Rajesh Chhetri,0645,2657.85,2026-08-22 21:44:28,Bajeko Sekuwa,Restaurant,Kathmandu,POS,ATM,0
+TXN00811,CUST029,Suresh Khadka,9726,1211.4,2026-08-31 12:15:22,Kathmandu University Fees,Education,Pokhara,Mobile Payment,Card Terminal,0
+TXN00163,CUST006,Bikash Basnet,6770,3486.98,2026-08-24 09:01:27,British Council,Education,Butwal,Online,Mobile App,0
+TXN00119,CUST004,Milan Poudel,1713,12947.75,2026-08-19 15:56:49,Foodmandu,Online Retail,Nepalgunj,Mobile Payment,Mobile App,0
+TXN00118,CUST004,Milan Poudel,8056,12454.53,2026-09-29 14:45:20,Daraz Nepal,Online Retail,Nepalgunj,Online,Mobile App,0
+TXN00653,CUST022,Rajesh Basnet,4986,908.41,2026-08-24 17:27:44,Norvic Hospital,Healthcare,Butwal,POS,Card Terminal,0
+TXN00073,CUST003,Sabitri Karki,8502,1122.35,2026-09-12 20:19:17,Norvic Hospital,Healthcare,Birgunj,POS,Mobile App,0
+TXN00229,CUST009,Menuka Acharya,8022,2217.49,2026-08-11 00:16:26,Nepal Electricity Authority,Utilities,Hetauda,Online,ATM,0
+TXN00884,CUST032,Kabita Shrestha,6815,1174.37,2026-09-25 08:19:27,QFX Cinemas,Entertainment,Birgunj,POS,POS Terminal,0
+TXN00679,CUST024,Naresh Gurung,6018,735.02,2026-09-29 21:28:14,Fun World,Entertainment,Kathmandu,POS,Card Terminal,0
+TXN00132,CUST004,Milan Poudel,8056,96106.32,2026-08-23 01:54:15,Neoteric Solution,Electronics,Dharan,ATM Withdrawal,ATM,1
+TXN00460,CUST017,Sarmila Poudel,3886,1148.41,2026-09-06 21:51:19,Grande Hospital,Healthcare,Biratnagar,POS,Mobile App,0
+TXN00786,CUST028,Kiran Basnet,6897,17644.92,2026-09-14 22:08:40,Annapurna Gold House,Jewelry,Kathmandu,Online,Web Browser,1
+TXN00713,CUST025,Pramod Poudel,7450,5564.68,2026-09-27 12:05:09,Electronics Store,Electronics,Dharan,Mobile Payment,ATM,1
+TXN00981,CUST035,Ashok KC,3705,8149.7,2026-09-23 17:56:14,Daraz Nepal,Online Retail,Janakpur,POS,Mobile App,0
+TXN00405,CUST014,Renuka Bista,5314,10409.41,2026-08-10 22:39:29,Daraz Nepal,Online Retail,Dhangadhi,International,Web Browser,0
+TXN00710,CUST025,Pramod Poudel,7450,7752.47,2026-09-04 11:57:52,Pokhara Travels,Travel,Dharan,Mobile Payment,POS Terminal,0
+TXN00891,CUST032,Kabita Shrestha,6815,1182.36,2026-09-16 13:46:02,QFX Cinemas,Entertainment,Birgunj,Mobile Payment,POS Terminal,0
+TXN00883,CUST032,Kabita Shrestha,6132,783.29,2026-09-24 17:56:38,QFX Cinemas,Entertainment,Birgunj,Online,POS Terminal,0
+TXN00615,CUST021,Ganesh Shrestha,9577,1946.76,2026-08-14 20:40:10,Nepal Electricity Authority,Utilities,Kathmandu,Mobile Payment,Card Terminal,0
+TXN00260,CUST010,Rajesh Rai,8903,4244.31,2026-09-24 10:38:12,NTC Recharge,Utilities,Pokhara,Mobile Payment,Card Terminal,0
+TXN00500,CUST018,Rajesh Chhetri,0803,1982.08,2026-09-11 06:53:40,Daraz Nepal,Online Retail,Kathmandu,POS,Mobile App,1
+TXN00798,CUST028,Kiran Basnet,6897,922.67,2026-08-28 10:56:15,Pokhara Travels,Travel,Itahari,POS,ATM,0
+TXN00837,CUST030,Kalpana Basnet,9590,855.58,2026-09-13 06:51:28,Fun World,Entertainment,Biratnagar,Mobile Payment,ATM,0
+TXN00195,CUST007,Roshan Subedi,3920,1823.84,2026-09-14 13:56:40,Living Style,Home Goods,Kathmandu,Online,POS Terminal,0
+TXN00863,CUST031,Bandana Lama,3522,7218.67,2026-08-31 11:17:02,Kathmandu University Fees,Education,Dharan,Mobile Payment,Mobile App,0
+TXN00285,CUST010,Rajesh Rai,3912,2692.37,2026-08-25 11:39:31,Nepal Chemist,Pharmacy,Pokhara,Mobile Payment,Mobile App,0
+TXN00387,CUST014,Renuka Bista,4000,5602.66,2026-09-14 22:17:09,Electronics Store,Electronics,Dhangadhi,Online,POS Terminal,1
+TXN00424,CUST015,Nabin Rai,4161,1370.7,2026-08-09 10:48:36,SastoDeal,Online Retail,Biratnagar,Mobile Payment,ATM,1
+TXN00956,CUST034,Sarita KC,1773,8228.33,2026-09-29 10:40:02,Daraz Nepal,Online Retail,Biratnagar,POS,Mobile App,0
+TXN00426,CUST015,Nabin Rai,4161,172.82,2026-08-19 14:59:49,Yeti Fashion,Clothing & Apparel,Biratnagar,Online,Mobile App,0
+TXN00011,CUST001,Roshan Rai,4352,4995.58,2026-09-19 12:35:24,Daraz Nepal,Online Retail,Pokhara,POS,ATM,0
+TXN00707,CUST025,Pramod Poudel,7450,4750.33,2026-08-28 11:59:08,Yeti Airlines,Travel,Dharan,Mobile Payment,Mobile App,0
+TXN00420,CUST015,Nabin Rai,8955,622.76,2026-09-09 14:19:36,United Colors Outlet,Clothing & Apparel,Kathmandu,Online,Mobile App,0
+TXN00280,CUST010,Rajesh Rai,3912,5000.0,2026-08-29 16:47:40,NTC Recharge,Utilities,Pokhara,ATM Withdrawal,ATM,0
+TXN00755,CUST027,Ramesh Sharma,3898,7041.0,2026-10-02 13:43:03,Neoteric Solution,Electronics,Hetauda,POS,Card Terminal,1
+TXN00670,CUST023,Shanti Acharya,2531,47387.47,2026-08-30 23:21:19,Pokhara Travels,Travel,Pokhara,Online,POS Terminal,1
+TXN00210,CUST008,Ramesh Acharya,8318,2769.84,2026-09-08 19:45:42,OR2K,Restaurant,Butwal,Online,Web Browser,0
+TXN00318,CUST011,Bikash Chhetri,6246,1030.91,2026-09-07 02:25:47,Home Decor Nepal,Home Goods,Dharan,Mobile Payment,Card Terminal,0
+TXN00642,CUST022,Rajesh Basnet,4986,2771.35,2026-08-27 20:52:02,Nepal Electricity Authority,Utilities,Butwal,Online,Card Terminal,0
+TXN00885,CUST032,Kabita Shrestha,6132,1596.27,2026-09-28 20:25:43,QFX Cinemas,Entertainment,Nepalgunj,Mobile Payment,ATM,1
+TXN00728,CUST026,Renuka Adhikari,1124,6788.37,2026-09-02 12:24:01,Daraz Nepal,Online Retail,Janakpur,Online,POS Terminal,0
+TXN00927,CUST033,Diwas Gurung,7075,5559.97,2026-08-15 15:10:39,Bhatbhateni Supermarket,Grocery,Dharan,POS,Card Terminal,0
+TXN00697,CUST025,Pramod Poudel,7450,8204.71,2026-10-03 17:33:24,Yeti Airlines,Travel,Dharan,Mobile Payment,Mobile App,0
+TXN00433,CUST016,Roshan Bhattarai,6951,1865.33,2026-09-08 18:36:27,Salesberry,Grocery,Dharan,Online,POS Terminal,0
+TXN00265,CUST010,Rajesh Rai,3912,7082.95,2026-09-25 11:14:12,Nepal Chemist,Pharmacy,Pokhara,POS,Mobile App,0
+TXN00685,CUST024,Naresh Gurung,6018,1740.11,2026-09-16 09:41:18,Daraz Nepal,Online Retail,Kathmandu,International,Mobile App,0
+TXN00637,CUST022,Rajesh Basnet,6367,1472.78,2026-09-18 11:04:45,Norvic Hospital,Healthcare,Butwal,Mobile Payment,ATM,0
+TXN00253,CUST009,Menuka Acharya,8022,2265.72,2026-09-05 13:00:24,Nepal Electricity Authority,Utilities,Pokhara,POS,ATM,0
+TXN00614,CUST021,Ganesh Shrestha,0410,1743.29,2026-09-02 20:52:13,NTC Recharge,Utilities,Kathmandu,Online,Card Terminal,0
+TXN00146,CUST005,Ashok Gurung,6561,853.82,2026-09-15 07:43:40,Neoteric Solution,Electronics,Bharatpur,POS,Mobile App,0
+TXN00160,CUST006,Bikash Basnet,6770,744.98,2026-09-10 13:00:16,Fun World,Entertainment,Butwal,POS,Web Browser,0
+TXN00942,CUST034,Sarita KC,8313,5249.33,2026-09-25 10:12:19,OR2K,Restaurant,Nepalgunj,Mobile Payment,Mobile App,0
+TXN00412,CUST015,Nabin Rai,4161,877.97,2026-09-14 15:57:44,Yeti Fashion,Clothing & Apparel,Biratnagar,Online,Mobile App,0
+TXN00858,CUST031,Bandana Lama,3522,5279.11,2026-10-03 13:59:51,Living Style,Home Goods,Janakpur,POS,Mobile App,0
+TXN00381,CUST013,Kamala Rai,4708,3560.63,2026-09-27 12:20:35,OR2K,Restaurant,Itahari,POS,POS Terminal,1
+TXN00234,CUST009,Menuka Acharya,8022,1696.82,2026-08-28 14:35:04,Sajha Fuel Station,Fuel,Pokhara,Online,ATM,0
+TXN00847,CUST030,Kalpana Basnet,9590,1575.93,2026-09-03 13:10:13,QFX Cinemas,Entertainment,Hetauda,Online,ATM,0
+TXN00400,CUST014,Renuka Bista,1646,8329.72,2026-09-03 10:15:12,QFX Cinemas,Entertainment,Hetauda,Mobile Payment,Web Browser,0
+TXN00182,CUST007,Roshan Subedi,1527,1492.61,2026-09-03 18:41:38,Home Decor Nepal,Home Goods,Kathmandu,Online,POS Terminal,0
+TXN00339,CUST012,Nabin Lama,0251,19920.38,2026-08-10 23:02:05,Annapurna Gold House,Jewelry,Nepalgunj,Mobile Payment,Mobile App,1
+TXN00982,CUST035,Ashok KC,3705,9321.08,2026-08-16 11:28:26,SastoDeal,Online Retail,Janakpur,POS,Mobile App,0
+TXN00834,CUST030,Kalpana Basnet,9590,593.74,2026-08-13 15:19:53,Nepal Electricity Authority,Utilities,Hetauda,Mobile Payment,ATM,0
+TXN00676,CUST024,Naresh Gurung,6018,2367.83,2026-08-17 18:13:34,Living Style,Home Goods,Butwal,POS,Web Browser,0
+TXN00247,CUST009,Menuka Acharya,8022,25063.12,2026-08-31 04:36:40,SastoDeal,Online Retail,Bhaktapur,ATM Withdrawal,Mobile App,1
+TXN00005,CUST001,Roshan Rai,4352,6610.32,2026-08-21 13:37:28,Foodmandu,Online Retail,Pokhara,International,Mobile App,0
+TXN00298,CUST010,Rajesh Rai,3912,5896.32,2026-10-08 13:59:58,CG Digital,Electronics,Biratnagar,POS,Mobile App,1
+TXN00120,CUST004,Milan Poudel,1713,10310.71,2026-08-23 14:29:40,Daraz Nepal,Online Retail,Nepalgunj,POS,POS Terminal,1
+TXN00706,CUST025,Pramod Poudel,7450,765.99,2026-10-04 11:17:36,Daraz Nepal,Online Retail,Dharan,POS,Mobile App,0
+TXN00211,CUST008,Ramesh Acharya,3122,4347.29,2026-09-03 07:33:23,Himalayan Java,Restaurant,Butwal,Mobile Payment,POS Terminal,0
+TXN00391,CUST014,Renuka Bista,5314,11101.41,2026-08-22 19:12:08,Fun World,Entertainment,Hetauda,Mobile Payment,Web Browser,0
+TXN00047,CUST002,Sanjay Chhetri,6594,5024.91,2026-09-07 10:45:36,OR2K,Restaurant,Birgunj,Online,POS Terminal,0
+TXN00016,CUST001,Roshan Rai,9325,5906.59,2026-09-03 14:59:06,Fun World,Entertainment,Kathmandu,Mobile Payment,Mobile App,0
+TXN00628,CUST022,Rajesh Basnet,7606,1441.82,2026-08-31 16:20:19,Yeti Fashion,Clothing & Apparel,Butwal,POS,Card Terminal,0
+TXN00656,CUST022,Rajesh Basnet,7606,1349.76,2026-08-10 13:59:41,Annapurna Gold House,Jewelry,Butwal,Online,Card Terminal,0
+TXN00972,CUST035,Ashok KC,9121,7856.18,2026-09-15 09:37:43,Nepal Oil Corporation Pump,Fuel,Janakpur,POS,Mobile App,0
+TXN00212,CUST008,Ramesh Acharya,7905,5299.96,2026-09-25 19:29:52,Himalayan Java,Restaurant,Hetauda,POS,POS Terminal,0
+TXN00508,CUST018,Rajesh Chhetri,0803,1925.75,2026-10-06 08:51:04,OR2K,Restaurant,Kathmandu,Online,Web Browser,0
+TXN00209,CUST008,Ramesh Acharya,7905,27419.23,2026-08-13 07:32:35,British Council,Education,Hetauda,Online,POS Terminal,0
+TXN00732,CUST026,Renuka Adhikari,1124,7162.19,2026-08-11 13:28:51,Foodmandu,Online Retail,Janakpur,Mobile Payment,POS Terminal,0
+TXN00075,CUST003,Sabitri Karki,3750,1723.78,2026-09-12 19:26:35,Foodmandu,Online Retail,Birgunj,International,Web Browser,0
+TXN00328,CUST012,Nabin Lama,9669,3195.88,2026-09-05 17:41:56,OR2K,Restaurant,Kathmandu,Online,Mobile App,0
+TXN00730,CUST026,Renuka Adhikari,1124,6926.55,2026-10-01 10:29:59,Daraz Nepal,Online Retail,Janakpur,Online,POS Terminal,0
+TXN00227,CUST009,Menuka Acharya,8022,1296.88,2026-09-28 17:49:34,Kathmandu University Fees,Education,Pokhara,Mobile Payment,Mobile App,0
+TXN00976,CUST035,Ashok KC,9121,14435.3,2026-09-18 11:53:19,Nepal Oil Corporation Pump,Fuel,Biratnagar,Online,Mobile App,0
+TXN00191,CUST007,Roshan Subedi,3920,1667.29,2026-09-04 16:12:46,Nepal Electricity Authority,Utilities,Kathmandu,Mobile Payment,POS Terminal,0
+TXN00469,CUST017,Sarmila Poudel,4837,1505.09,2026-09-18 20:34:27,Nepal Electricity Authority,Utilities,Biratnagar,Mobile Payment,POS Terminal,0
+TXN00102,CUST003,Sabitri Karki,8502,969.84,2026-08-28 12:39:02,Daraz Nepal,Online Retail,Birgunj,Online,Mobile App,0
+TXN00220,CUST009,Menuka Acharya,8022,1467.89,2026-09-03 13:03:00,NTC Recharge,Utilities,Hetauda,Mobile Payment,ATM,0
+TXN00933,CUST033,Diwas Gurung,9201,2634.57,2026-09-19 10:36:12,Electronics Store,Electronics,Dharan,POS,ATM,0
+TXN00046,CUST002,Sanjay Chhetri,9798,4664.61,2026-09-05 16:29:09,NTC Recharge,Utilities,Dhangadhi,Online,POS Terminal,0
+TXN00985,CUST035,Ashok KC,0474,6779.96,2026-09-09 18:17:36,Daraz Nepal,Online Retail,Janakpur,Online,Mobile App,0
+TXN00698,CUST025,Pramod Poudel,7450,3519.16,2026-08-31 13:53:04,Foodmandu,Online Retail,Dharan,POS,Mobile App,0
+TXN00380,CUST013,Kamala Rai,8742,6112.45,2026-09-21 15:17:51,British Council,Education,Biratnagar,Online,POS Terminal,0
+TXN00950,CUST034,Sarita KC,8313,7083.8,2026-08-30 06:20:01,British Council,Education,Nepalgunj,Online,Mobile App,0
+TXN00183,CUST007,Roshan Subedi,1527,2088.64,2026-09-22 11:41:45,Home Decor Nepal,Home Goods,Kathmandu,Mobile Payment,POS Terminal,0
+TXN00870,CUST031,Bandana Lama,3522,38748.51,2026-08-13 00:46:15,Sagarmatha Jewellers,Jewelry,Kathmandu,International,ATM,1
+TXN00537,CUST019,Deepak Magar,2165,3251.7,2026-08-09 16:27:58,Foodmandu,Online Retail,Dharan,POS,Web Browser,0
+TXN00521,CUST018,Rajesh Chhetri,0645,2323.88,2026-09-02 14:43:08,OR2K,Restaurant,Kathmandu,Online,ATM,0
+TXN00967,CUST034,Sarita KC,1773,7633.81,2026-09-04 15:47:39,Daraz Nepal,Online Retail,Biratnagar,Mobile Payment,Mobile App,0
+TXN00445,CUST016,Roshan Bhattarai,6951,2651.33,2026-09-03 07:46:02,British Council,Education,Dharan,Mobile Payment,Mobile App,0
+TXN00895,CUST032,Kabita Shrestha,6815,50.0,2026-09-21 17:47:44,Fun World,Entertainment,Pokhara,Mobile Payment,POS Terminal,0
+TXN00986,CUST035,Ashok KC,9121,14267.24,2026-10-07 18:35:28,Sagarmatha Jewellers,Jewelry,Biratnagar,POS,Mobile App,0
+TXN00846,CUST030,Kalpana Basnet,1323,1367.96,2026-09-10 12:14:36,Nepal Oil Corporation Pump,Fuel,Hetauda,Mobile Payment,ATM,0
+TXN00844,CUST030,Kalpana Basnet,1323,538.63,2026-09-19 07:17:29,Nepal Electricity Authority,Utilities,Hetauda,Mobile Payment,Web Browser,0
+TXN00054,CUST002,Sanjay Chhetri,9798,8422.96,2026-09-25 08:12:52,NTC Recharge,Utilities,Birgunj,Mobile Payment,POS Terminal,0
+TXN00551,CUST019,Deepak Magar,1476,1153.69,2026-08-30 21:28:48,OR2K,Restaurant,Dharan,POS,Web Browser,0
+TXN00361,CUST013,Kamala Rai,4708,20000.0,2026-09-03 17:06:52,Himalayan Java,Restaurant,Pokhara,ATM Withdrawal,ATM,0
+TXN00980,CUST035,Ashok KC,0474,8244.57,2026-08-30 14:36:05,Nepal Chemist,Pharmacy,Biratnagar,Online,POS Terminal,0
+TXN00395,CUST014,Renuka Bista,1646,8498.07,2026-10-04 10:52:52,Foodmandu,Online Retail,Dhangadhi,Mobile Payment,POS Terminal,0
+TXN00311,CUST011,Bikash Chhetri,6246,498.3,2026-10-04 19:17:49,Living Style,Home Goods,Dharan,Online,Card Terminal,0
+TXN00049,CUST002,Sanjay Chhetri,6594,5961.81,2026-09-26 10:01:28,QFX Cinemas,Entertainment,Birgunj,POS,Mobile App,0
+TXN00029,CUST002,Sanjay Chhetri,6594,4532.35,2026-09-15 10:24:36,NTC Recharge,Utilities,Birgunj,POS,POS Terminal,0
+TXN00548,CUST019,Deepak Magar,2165,8443.02,2026-08-11 15:26:34,Home Decor Nepal,Home Goods,Lalitpur,Online,Web Browser,0
+TXN00050,CUST002,Sanjay Chhetri,6594,3537.35,2026-08-23 14:03:45,Pokhara Travels,Travel,Dhangadhi,Online,POS Terminal,0
+TXN00757,CUST027,Ramesh Sharma,2858,7238.1,2026-08-24 09:38:18,Annapurna Gold House,Jewelry,Nepalgunj,POS,Web Browser,0
+TXN00322,CUST011,Bikash Chhetri,6246,428.87,2026-08-11 12:49:09,Yeti Airlines,Travel,Dharan,Online,Card Terminal,0
+TXN00657,CUST022,Rajesh Basnet,7606,2084.15,2026-09-16 16:06:00,Annapurna Gold House,Jewelry,Butwal,Online,Card Terminal,0
+TXN00178,CUST007,Roshan Subedi,2522,2078.74,2026-08-26 13:01:15,Nepal Electricity Authority,Utilities,Kathmandu,Mobile Payment,Card Terminal,0
+TXN00556,CUST019,Deepak Magar,2165,8457.58,2026-08-28 11:48:22,Foodmandu,Online Retail,Dharan,Mobile Payment,Web Browser,0
+TXN00585,CUST020,Yubraj Karki,3696,2409.8,2026-09-13 18:44:02,Nepal Electricity Authority,Utilities,Biratnagar,Online,ATM,0
+TXN00922,CUST033,Diwas Gurung,7075,3584.79,2026-09-07 22:19:36,Salesberry,Grocery,Dharan,Online,Card Terminal,0
+TXN00766,CUST027,Ramesh Sharma,3898,34086.64,2026-08-26 18:09:33,Annapurna Gold House,Jewelry,Nepalgunj,Mobile Payment,Web Browser,0
+TXN00602,CUST020,Yubraj Karki,3696,21203.36,2026-09-11 01:46:29,Sagarmatha Jewellers,Jewelry,Bhaktapur,ATM Withdrawal,Mobile App,1
+TXN00914,CUST033,Diwas Gurung,6929,3253.99,2026-08-29 15:14:01,Big Mart,Grocery,Dharan,Mobile Payment,Card Terminal,0
+TXN00315,CUST011,Bikash Chhetri,6246,353.23,2026-09-14 17:37:57,Living Style,Home Goods,Dharan,POS,Card Terminal,0
+TXN00092,CUST003,Sabitri Karki,8502,1246.92,2026-10-04 17:05:17,Foodmandu,Online Retail,Birgunj,Mobile Payment,Mobile App,0
+TXN00970,CUST035,Ashok KC,9121,6756.19,2026-10-08 13:06:45,Daraz Nepal,Online Retail,Biratnagar,Mobile Payment,Mobile App,0
+TXN00193,CUST007,Roshan Subedi,3920,945.84,2026-09-09 16:46:33,Home Decor Nepal,Home Goods,Kathmandu,POS,POS Terminal,0
+TXN00043,CUST002,Sanjay Chhetri,9798,11925.29,2026-09-04 16:00:54,Fun World,Entertainment,Hetauda,Mobile Payment,POS Terminal,0
+TXN00852,CUST030,Kalpana Basnet,1323,1490.15,2026-09-13 06:00:18,Sajha Fuel Station,Fuel,Hetauda,Online,ATM,0
+TXN00541,CUST019,Deepak Magar,2165,8331.21,2026-09-30 13:41:59,Foodmandu,Online Retail,Lalitpur,Online,Web Browser,0
+TXN00057,CUST002,Sanjay Chhetri,9798,5082.5,2026-08-10 09:58:02,Nepal Electricity Authority,Utilities,Dhangadhi,Mobile Payment,Mobile App,0
+TXN00716,CUST025,Pramod Poudel,7450,2030.84,2026-08-23 13:20:00,Foodmandu,Online Retail,Dharan,Online,Mobile App,0
+TXN00701,CUST025,Pramod Poudel,7450,6967.92,2026-09-06 17:12:20,SastoDeal,Online Retail,Dhangadhi,Mobile Payment,Mobile App,0
+TXN00989,CUST035,Ashok KC,3705,6818.03,2026-08-30 18:03:45,Alpha Pharmacy,Pharmacy,Biratnagar,Online,Mobile App,0
+TXN00295,CUST010,Rajesh Rai,8903,7698.74,2026-08-23 13:11:56,NTC Recharge,Utilities,Pokhara,POS,Mobile App,0
+TXN00790,CUST028,Kiran Basnet,6897,977.6,2026-08-31 19:34:21,Daraz Nepal,Online Retail,Itahari,International,Web Browser,0
+TXN00806,CUST028,Kiran Basnet,6897,170.19,2026-10-03 16:15:49,Grande Hospital,Healthcare,Birgunj,POS,ATM,0
+TXN00510,CUST018,Rajesh Chhetri,0645,2113.15,2026-08-30 10:50:54,OR2K,Restaurant,Kathmandu,POS,ATM,0
+TXN00314,CUST011,Bikash Chhetri,6246,3342.52,2026-09-17 20:13:47,Living Style,Home Goods,Dharan,Mobile Payment,Mobile App,0
+TXN00399,CUST014,Renuka Bista,1646,54802.96,2026-09-05 21:28:26,Annapurna Gold House,Jewelry,Butwal,Online,Mobile App,1
+TXN00625,CUST022,Rajesh Basnet,7606,4668.91,2026-09-01 20:59:12,Pokhara Travels,Travel,Butwal,Mobile Payment,Mobile App,0
+TXN00496,CUST018,Rajesh Chhetri,0645,1749.57,2026-08-16 15:25:02,Daraz Nepal,Online Retail,Lalitpur,International,Web Browser,0
+TXN00575,CUST020,Yubraj Karki,3696,2491.36,2026-08-20 18:44:26,United Colors Outlet,Clothing & Apparel,Biratnagar,Mobile Payment,ATM,0
+TXN00330,CUST012,Nabin Lama,9669,3936.96,2026-09-09 16:10:27,Annapurna Gold House,Jewelry,Kathmandu,Mobile Payment,Mobile App,0
+TXN00107,CUST003,Sabitri Karki,3750,2878.38,2026-09-25 13:17:48,Norvic Hospital,Healthcare,Birgunj,Mobile Payment,Mobile App,0
+TXN00504,CUST018,Rajesh Chhetri,3115,2761.89,2026-09-21 14:57:41,Sagarmatha Jewellers,Jewelry,Kathmandu,Online,ATM,0
+TXN00025,CUST002,Sanjay Chhetri,9798,3475.1,2026-09-21 12:07:51,Fun World,Entertainment,Dhangadhi,POS,POS Terminal,0
